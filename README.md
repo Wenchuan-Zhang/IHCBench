@@ -15,7 +15,7 @@
 
 Clinical immunohistochemistry (IHC) reading spans three representational levels: **low-level** chromogen perception (sensing brown DAB or red-brown AEC optical density), **mid-level** cellular and subcellular attribution (resolving target tumour cells from immune or stromal cells and localising signal to nucleus, cytoplasm or membrane), and **high-level** rule-governed quantification and multi-marker panel reasoning. Whole-image evaluations collapse this hierarchy into low-level shortcuts: where global chromogen volume predicts the label, none of 20 openly released generative vision–language models (VLMs) significantly outperforms a five-statistic colour-only probe.
 
-**IHCBench** is the first cell-grounded, workflow-aligned IHC benchmark, containing **33,173 questions in 38 task groups across 24,069 distinct images** and explicitly disentangling the levels of diagnostic practice across three parts:
+**IHCBench** is a cell-grounded, workflow-aligned IHC benchmark, containing **33,173 questions in 38 task groups across 24,069 distinct images** and explicitly disentangling the levels of diagnostic practice across three parts:
 
 - **IHCBench-Read** (9 groups, 20,337 questions, with image): mid-level cellular and compartmental grounding across a patient- and gene-isolated HPA10M test split, paired opposite-answer cell-type questions on one image, mIF-restained sections and four-circled-cell identification.
 - **IHCBench-Score** (19 groups, 6,181 questions, with image): mid-to-high-level assessability, abstention on tumour-free fields, simultaneous three-class cell counting, multi-field ranking and clinical biomarker scoring (ER, PR, HER2, Ki-67 and PD-L1).
