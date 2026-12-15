@@ -1,0 +1,31 @@
+rank	model	run	category	Read	Score	Know	overall
+1	Claude Opus 5.5	claude-opus-5-5	Closed-source (larger tier)	0.6257	0.3462	0.9673	0.6464
+2	Gemini 3.5 Flash	gemini-3.5-flash	Closed-source (larger tier)	0.5932	0.3733	0.9152	0.6272
+3	GPT-5.6 Sol	gpt-5.6-sol	Closed-source (larger tier)	0.5240	0.3499	0.9327	0.6022
+4	Claude Haiku 5.5	claude-haiku-5-5	Closed-source	0.5603	0.3296	0.7395	0.5431
+5	GPT-5.6 Luna	gpt-5.6-luna	Closed-source	0.4243	0.2977	0.8720	0.5313
+6	Gemini 3.5 Flash-Lite	gemini-3.5-flash-lite	Closed-source	0.5344	0.3425	0.5859	0.4876
+7	Gemma-4-12B-it	gemma-4-12B-it	Open, larger (12-32B)	0.3981	0.3068	0.4792	0.3947
+8	Qwen3.5-9B	Qwen3.5-9B	General	0.3646	0.3040	0.3859	0.3515
+9	HuatuoGPT-3-9B	HuatuoGPT-3-9B	Medical	0.3582	0.3199	0.3560	0.3447
+10	Qwen3-VL-30B-A3B-Thinking	Qwen3-VL-30B-A3B-Thinking	Open, larger (12-32B)	0.2750	0.2524	0.4448	0.3240
+11	GLM-4.6V-Flash	GLM-4.6V-Flash	General	0.3512	0.2652	0.2819	0.2995
+12	InternVL3.5-14B	InternVL3_5-14B	Open, larger (12-32B)	0.2356	0.2845	0.2969	0.2723
+13	Qwen3-VL-8B-Instruct	Qwen3-VL-8B-Instruct	General	0.2136	0.2474	0.2821	0.2477
+14	InternVL3.5-8B	InternVL3_5-8B	General	0.2493	0.2651	0.2088	0.2411
+15	Qwen2.5-VL-32B-Instruct (AWQ)	Qwen2.5-VL-32B-Instruct-AWQ	Open, larger (12-32B)	0.1506	0.1927	0.3461	0.2298
+16	OctoMed-8B	OctoMed-8B	Medical	0.1815	0.1492	0.3326	0.2211
+17	Gemma-4-E4B-it	gemma-4-E4B-it	General	0.1375	0.2299	0.2648	0.2107
+18	Lingshu-I-8B	Lingshu-I-8B	Medical	0.1513	0.2441	0.2131	0.2028
+19	InternVL3-8B	InternVL3-8B	General	0.1528	0.1940	0.2184	0.1884
+20	Qwen2.5-VL-7B-Instruct	Qwen2.5-VL-7B-Instruct	General	0.1106	0.1747	0.2034	0.1629
+21	CLOVER-Qwen2.5-VL	CLOVER-Qwen2.5-VL	Pathology	0.0894	0.1965	0.1857	0.1572
+22	MedGemma-1.5-4B-it	medgemma-1.5-4b-it	Medical	0.0894	0.1180	0.2148	0.1408
+23	MiniCPM-V-4.6	MiniCPM-V-4.6	General	0.1139	0.1416	0.1335	0.1297
+24	ScaleReasoner-R1	ScaleReasoner-R1	Pathology	0.0722	0.1556	0.0865	0.1048
+25	Patho-R1-7B	Patho-R1-7B	Pathology	0.0689	0.1561	0.0873	0.1041
+26	LLaVA-v1.5-7B	llava-v1.5-7b	General	0.0389	0.0796	0.1262	0.0816
+27	Quilt-LLaVA-v1.5-7B	Quilt-Llava-v1.5-7b	Pathology	0.0300	0.0836	0.1067	0.0735
+28	LLaVA-Med-v1.5-Mistral-7B	llava-med-v1.5-mistral-7b	Medical	0.0417	0.0640	0.1122	0.0726
+29	PathGen-LLaVA	PathGen-LLaVA	Pathology	0.0675	0.1440	0.0064	0.0726
+30	Patho-R1-3B	Patho-R1-3B	Pathology	0.0244	0.0513	0.0070	0.0276

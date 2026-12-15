@@ -1,0 +1,39 @@
+group	part	step	n	measure	lower_is_better	median	best	best_model
+hpa_pair	Read	3	2000	both questions of an image correct	False	0.0300	0.2790	GLM-4.6V-Flash
+hpa_cancer_location	Read	4	11997	strata-weighted accuracy	False	0.3722	0.5039	HuatuoGPT-3-9B
+hpa_normal_location	Read	4	1999	strata-weighted accuracy	False	0.3282	0.4439	HuatuoGPT-3-9B
+restained_location_celltype	Read	3, 4	751	both correct, balanced over answer classes	False	0.2346	0.5091	HuatuoGPT-3-9B
+cellset_deepliif	Read	3	1184	all four correct	False	0.1613	0.5921	GLM-4.6V-Flash
+cellset_lynsec	Read	3	758	all four correct	False	0.0785	0.3391	Qwen3.5-9B
+cellset_restained	Read	3	957	all four correct	False	0.1400	0.3783	Qwen3.5-9B
+tumourcell_patherea	Read	3	314	all four correct	False	0.1990	0.3280	InternVL3.5-8B
+tumourcell_ignite	Read	3	377	all four correct	False	0.0849	0.1830	GLM-4.6V-Flash
+pdl1_tps_ignite	Score	6	349	right category and within 10 points, balanced over categories	False	0.1914	0.5650	HuatuoGPT-3-9B
+declining_ignite	Score	2	323	balanced accuracy	False	0.5000	0.5942	HuatuoGPT-3-9B
+assess_pdl1_ignite	Score	2	200	balanced accuracy over all-negative and no-tumour fields	False	0.0525	0.5550	HuatuoGPT-3-9B
+assess_ki67_patherea	Score	2	309	balanced accuracy over all-negative and no-tumour fields	False	0.0000	0.4863	Lingshu-I-8B
+count_patherea	Score	6	1351	all three counts within tolerance	False	0.0311	0.2073	InternVL3.5-8B
+count_ignite	Score	6	349	all three counts within tolerance	False	0.0000	0.0086	HuatuoGPT-3-9B
+lab_er_percent	Score	6	500	mean absolute error (lower is better)	True	25.2514	7.8023	Lingshu-I-8B
+lab_pr_percent	Score	6	500	mean absolute error (lower is better)	True	28.2399	5.5346	Lingshu-I-8B
+lab_ki67_index	Score	6	500	mean absolute error (lower is better)	True	15.2228	8.0439	InternVL3.5-8B
+lab_er_hscore	Score	5, 6	500	mean absolute error (lower is better)	True	89.9810	52.0047	HuatuoGPT-3-9B
+lab_pr_hscore	Score	5, 6	500	mean absolute error (lower is better)	True	108.7192	25.5246	HuatuoGPT-3-9B
+lab_her2_score	Score	5	500	exact four-tier score	False	0.4600	0.5720	Qwen3-VL-8B-Instruct
+rank4_tps_ignite	Score	6	25	whole order correct	False	0.2800	0.5200	Qwen2.5-VL-7B-Instruct
+rank4_deepliif	Score	6	63	whole order correct	False	0.1587	0.3492	HuatuoGPT-3-9B
+rank6_ki67_bcdata	Score	6	44	whole order correct	False	0.0341	0.1591	GLM-4.6V-Flash
+rank6_ki67_patherea	Score	6	30	whole order correct	False	0.0333	0.1667	Qwen3.5-9B
+rank6_er_lab	Score	6	61	whole order correct	False	0.0574	0.2459	Qwen3-VL-8B-Instruct
+rank6_pr_lab	Score	6	25	whole order correct	False	0.0000	0.0800	Qwen3-VL-8B-Instruct
+rank6_ki67_lab	Score	6	52	whole order correct	False	0.0192	0.1346	HuatuoGPT-3-9B
+kb_consistency_pairs	Know	K	1460	both questions of a pair correct	False	0.1788	0.4521	Qwen3.5-9B
+kb_none_or_tie	Know	K	759	accuracy	False	0.3360	0.4875	OctoMed-8B
+kb_pitfall	Know	K	282	accuracy	False	0.3067	0.5248	HuatuoGPT-3-9B
+kb_panel_choice	Know	K	300	exactly the useful markers	False	0.0500	0.2600	OctoMed-8B
+kb_scoring_rules	Know	K	262	both questions of a pair correct	False	0.3053	0.4427	OctoMed-8B
+kb_panel_reading	Know	K	1873	accuracy	False	0.2750	0.4859	Qwen3.5-9B
+kb_two_step_chain	Know	K	648	both steps correct	False	0.0525	0.3256	Gemma-4-E4B-it
+kb_immunoprofile	Know	K	708	all six correct	False	0.1476	0.3602	Qwen3.5-9B
+kb_marker_six_tumours	Know	K	250	all six correct	False	0.1560	0.3800	Qwen3.5-9B
+kb_scoring_cases	Know	K	113	accuracy	False	0.2832	0.4867	Qwen3.5-9B

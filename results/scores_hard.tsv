@@ -1,0 +1,931 @@
+model	run	category	group	part	value	lower_is_better
+Claude Haiku 5.5	claude-haiku-5-5	Closed-source	hpa_pair	Read	0.346667	False
+Claude Haiku 5.5	claude-haiku-5-5	Closed-source	restained_location_celltype	Read	0.808333	False
+Claude Haiku 5.5	claude-haiku-5-5	Closed-source	cellset_deepliif	Read	0.626667	False
+Claude Haiku 5.5	claude-haiku-5-5	Closed-source	cellset_lynsec	Read	0.653333	False
+Claude Haiku 5.5	claude-haiku-5-5	Closed-source	cellset_restained	Read	0.586667	False
+Claude Haiku 5.5	claude-haiku-5-5	Closed-source	tumourcell_ignite	Read	0.340000	False
+Claude Haiku 5.5	claude-haiku-5-5	Closed-source	pdl1_tps_ignite	Score	0.364600	False
+Claude Haiku 5.5	claude-haiku-5-5	Closed-source	declining_ignite	Score	0.690000	False
+Claude Haiku 5.5	claude-haiku-5-5	Closed-source	assess_pdl1_ignite	Score	0.671053	False
+Claude Haiku 5.5	claude-haiku-5-5	Closed-source	count_ignite	Score	0.000000	False
+Claude Haiku 5.5	claude-haiku-5-5	Closed-source	lab_er_percent	Score	10.382000	True
+Claude Haiku 5.5	claude-haiku-5-5	Closed-source	lab_pr_percent	Score	7.359000	True
+Claude Haiku 5.5	claude-haiku-5-5	Closed-source	lab_ki67_index	Score	9.614400	True
+Claude Haiku 5.5	claude-haiku-5-5	Closed-source	lab_er_hscore	Score	24.663000	True
+Claude Haiku 5.5	claude-haiku-5-5	Closed-source	lab_pr_hscore	Score	22.332600	True
+Claude Haiku 5.5	claude-haiku-5-5	Closed-source	lab_her2_score	Score	0.540000	False
+Claude Haiku 5.5	claude-haiku-5-5	Closed-source	rank4_tps_ignite	Score	0.320000	False
+Claude Haiku 5.5	claude-haiku-5-5	Closed-source	rank4_deepliif	Score	0.428571	False
+Claude Haiku 5.5	claude-haiku-5-5	Closed-source	rank6_er_lab	Score	0.147541	False
+Claude Haiku 5.5	claude-haiku-5-5	Closed-source	rank6_pr_lab	Score	0.000000	False
+Claude Haiku 5.5	claude-haiku-5-5	Closed-source	rank6_ki67_lab	Score	0.134615	False
+Claude Haiku 5.5	claude-haiku-5-5	Closed-source	kb_consistency_pairs	Know	0.820000	False
+Claude Haiku 5.5	claude-haiku-5-5	Closed-source	kb_none_or_tie	Know	0.750000	False
+Claude Haiku 5.5	claude-haiku-5-5	Closed-source	kb_pitfall	Know	0.710000	False
+Claude Haiku 5.5	claude-haiku-5-5	Closed-source	kb_panel_choice	Know	0.708861	False
+Claude Haiku 5.5	claude-haiku-5-5	Closed-source	kb_scoring_rules	Know	0.760000	False
+Claude Haiku 5.5	claude-haiku-5-5	Closed-source	kb_panel_reading	Know	0.740000	False
+Claude Haiku 5.5	claude-haiku-5-5	Closed-source	kb_two_step_chain	Know	0.846154	False
+Claude Haiku 5.5	claude-haiku-5-5	Closed-source	kb_immunoprofile	Know	0.640000	False
+Claude Haiku 5.5	claude-haiku-5-5	Closed-source	kb_marker_six_tumours	Know	0.620000	False
+Claude Haiku 5.5	claude-haiku-5-5	Closed-source	kb_scoring_cases	Know	0.800000	False
+GPT-5.6 Luna	gpt-5.6-luna	Closed-source	hpa_pair	Read	0.146667	False
+GPT-5.6 Luna	gpt-5.6-luna	Closed-source	restained_location_celltype	Read	0.445833	False
+GPT-5.6 Luna	gpt-5.6-luna	Closed-source	cellset_deepliif	Read	0.580000	False
+GPT-5.6 Luna	gpt-5.6-luna	Closed-source	cellset_lynsec	Read	0.666667	False
+GPT-5.6 Luna	gpt-5.6-luna	Closed-source	cellset_restained	Read	0.500000	False
+GPT-5.6 Luna	gpt-5.6-luna	Closed-source	tumourcell_ignite	Read	0.206667	False
+GPT-5.6 Luna	gpt-5.6-luna	Closed-source	pdl1_tps_ignite	Score	0.229268	False
+GPT-5.6 Luna	gpt-5.6-luna	Closed-source	declining_ignite	Score	0.520000	False
+GPT-5.6 Luna	gpt-5.6-luna	Closed-source	assess_pdl1_ignite	Score	0.342105	False
+GPT-5.6 Luna	gpt-5.6-luna	Closed-source	count_ignite	Score	0.013333	False
+GPT-5.6 Luna	gpt-5.6-luna	Closed-source	lab_er_percent	Score	11.829200	True
+GPT-5.6 Luna	gpt-5.6-luna	Closed-source	lab_pr_percent	Score	11.788200	True
+GPT-5.6 Luna	gpt-5.6-luna	Closed-source	lab_ki67_index	Score	6.454400	True
+GPT-5.6 Luna	gpt-5.6-luna	Closed-source	lab_er_hscore	Score	36.453800	True
+GPT-5.6 Luna	gpt-5.6-luna	Closed-source	lab_pr_hscore	Score	41.053000	True
+GPT-5.6 Luna	gpt-5.6-luna	Closed-source	lab_her2_score	Score	0.660000	False
+GPT-5.6 Luna	gpt-5.6-luna	Closed-source	rank4_tps_ignite	Score	0.320000	False
+GPT-5.6 Luna	gpt-5.6-luna	Closed-source	rank4_deepliif	Score	0.396825	False
+GPT-5.6 Luna	gpt-5.6-luna	Closed-source	rank6_er_lab	Score	0.163934	False
+GPT-5.6 Luna	gpt-5.6-luna	Closed-source	rank6_pr_lab	Score	0.120000	False
+GPT-5.6 Luna	gpt-5.6-luna	Closed-source	rank6_ki67_lab	Score	0.211538	False
+GPT-5.6 Luna	gpt-5.6-luna	Closed-source	kb_consistency_pairs	Know	0.820000	False
+GPT-5.6 Luna	gpt-5.6-luna	Closed-source	kb_none_or_tie	Know	0.880000	False
+GPT-5.6 Luna	gpt-5.6-luna	Closed-source	kb_pitfall	Know	0.820000	False
+GPT-5.6 Luna	gpt-5.6-luna	Closed-source	kb_panel_choice	Know	0.962025	False
+GPT-5.6 Luna	gpt-5.6-luna	Closed-source	kb_scoring_rules	Know	0.900000	False
+GPT-5.6 Luna	gpt-5.6-luna	Closed-source	kb_panel_reading	Know	0.930000	False
+GPT-5.6 Luna	gpt-5.6-luna	Closed-source	kb_two_step_chain	Know	0.934066	False
+GPT-5.6 Luna	gpt-5.6-luna	Closed-source	kb_immunoprofile	Know	0.780000	False
+GPT-5.6 Luna	gpt-5.6-luna	Closed-source	kb_marker_six_tumours	Know	0.810000	False
+GPT-5.6 Luna	gpt-5.6-luna	Closed-source	kb_scoring_cases	Know	0.884211	False
+Gemini 3.5 Flash-Lite	gemini-3.5-flash-lite	Closed-source	hpa_pair	Read	0.320000	False
+Gemini 3.5 Flash-Lite	gemini-3.5-flash-lite	Closed-source	restained_location_celltype	Read	0.833333	False
+Gemini 3.5 Flash-Lite	gemini-3.5-flash-lite	Closed-source	cellset_deepliif	Read	0.613333	False
+Gemini 3.5 Flash-Lite	gemini-3.5-flash-lite	Closed-source	cellset_lynsec	Read	0.580000	False
+Gemini 3.5 Flash-Lite	gemini-3.5-flash-lite	Closed-source	cellset_restained	Read	0.540000	False
+Gemini 3.5 Flash-Lite	gemini-3.5-flash-lite	Closed-source	tumourcell_ignite	Read	0.320000	False
+Gemini 3.5 Flash-Lite	gemini-3.5-flash-lite	Closed-source	pdl1_tps_ignite	Score	0.528559	False
+Gemini 3.5 Flash-Lite	gemini-3.5-flash-lite	Closed-source	declining_ignite	Score	0.595000	False
+Gemini 3.5 Flash-Lite	gemini-3.5-flash-lite	Closed-source	assess_pdl1_ignite	Score	0.657895	False
+Gemini 3.5 Flash-Lite	gemini-3.5-flash-lite	Closed-source	count_ignite	Score	0.013333	False
+Gemini 3.5 Flash-Lite	gemini-3.5-flash-lite	Closed-source	lab_er_percent	Score	11.673600	True
+Gemini 3.5 Flash-Lite	gemini-3.5-flash-lite	Closed-source	lab_pr_percent	Score	10.168200	True
+Gemini 3.5 Flash-Lite	gemini-3.5-flash-lite	Closed-source	lab_ki67_index	Score	9.037200	True
+Gemini 3.5 Flash-Lite	gemini-3.5-flash-lite	Closed-source	lab_er_hscore	Score	37.508600	True
+Gemini 3.5 Flash-Lite	gemini-3.5-flash-lite	Closed-source	lab_pr_hscore	Score	27.076200	True
+Gemini 3.5 Flash-Lite	gemini-3.5-flash-lite	Closed-source	lab_her2_score	Score	0.600000	False
+Gemini 3.5 Flash-Lite	gemini-3.5-flash-lite	Closed-source	rank4_tps_ignite	Score	0.360000	False
+Gemini 3.5 Flash-Lite	gemini-3.5-flash-lite	Closed-source	rank4_deepliif	Score	0.238095	False
+Gemini 3.5 Flash-Lite	gemini-3.5-flash-lite	Closed-source	rank6_er_lab	Score	0.278689	False
+Gemini 3.5 Flash-Lite	gemini-3.5-flash-lite	Closed-source	rank6_pr_lab	Score	0.000000	False
+Gemini 3.5 Flash-Lite	gemini-3.5-flash-lite	Closed-source	rank6_ki67_lab	Score	0.153846	False
+Gemini 3.5 Flash-Lite	gemini-3.5-flash-lite	Closed-source	kb_consistency_pairs	Know	0.660000	False
+Gemini 3.5 Flash-Lite	gemini-3.5-flash-lite	Closed-source	kb_none_or_tie	Know	0.650000	False
+Gemini 3.5 Flash-Lite	gemini-3.5-flash-lite	Closed-source	kb_pitfall	Know	0.440000	False
+Gemini 3.5 Flash-Lite	gemini-3.5-flash-lite	Closed-source	kb_panel_choice	Know	0.620253	False
+Gemini 3.5 Flash-Lite	gemini-3.5-flash-lite	Closed-source	kb_scoring_rules	Know	0.560000	False
+Gemini 3.5 Flash-Lite	gemini-3.5-flash-lite	Closed-source	kb_panel_reading	Know	0.710000	False
+Gemini 3.5 Flash-Lite	gemini-3.5-flash-lite	Closed-source	kb_two_step_chain	Know	0.439560	False
+Gemini 3.5 Flash-Lite	gemini-3.5-flash-lite	Closed-source	kb_immunoprofile	Know	0.670000	False
+Gemini 3.5 Flash-Lite	gemini-3.5-flash-lite	Closed-source	kb_marker_six_tumours	Know	0.520000	False
+Gemini 3.5 Flash-Lite	gemini-3.5-flash-lite	Closed-source	kb_scoring_cases	Know	0.589474	False
+Claude Opus 5.5	claude-opus-5-5	Closed-source (larger tier)	hpa_pair	Read	0.426667	False
+Claude Opus 5.5	claude-opus-5-5	Closed-source (larger tier)	restained_location_celltype	Read	0.820833	False
+Claude Opus 5.5	claude-opus-5-5	Closed-source (larger tier)	cellset_deepliif	Read	0.640000	False
+Claude Opus 5.5	claude-opus-5-5	Closed-source (larger tier)	cellset_lynsec	Read	0.733333	False
+Claude Opus 5.5	claude-opus-5-5	Closed-source (larger tier)	cellset_restained	Read	0.746667	False
+Claude Opus 5.5	claude-opus-5-5	Closed-source (larger tier)	tumourcell_ignite	Read	0.386667	False
+Claude Opus 5.5	claude-opus-5-5	Closed-source (larger tier)	pdl1_tps_ignite	Score	0.402157	False
+Claude Opus 5.5	claude-opus-5-5	Closed-source (larger tier)	declining_ignite	Score	0.645000	False
+Claude Opus 5.5	claude-opus-5-5	Closed-source (larger tier)	assess_pdl1_ignite	Score	0.618421	False
+Claude Opus 5.5	claude-opus-5-5	Closed-source (larger tier)	count_ignite	Score	0.000000	False
+Claude Opus 5.5	claude-opus-5-5	Closed-source (larger tier)	lab_er_percent	Score	11.614000	True
+Claude Opus 5.5	claude-opus-5-5	Closed-source (larger tier)	lab_pr_percent	Score	8.224600	True
+Claude Opus 5.5	claude-opus-5-5	Closed-source (larger tier)	lab_ki67_index	Score	6.806000	True
+Claude Opus 5.5	claude-opus-5-5	Closed-source (larger tier)	lab_er_hscore	Score	26.108600	True
+Claude Opus 5.5	claude-opus-5-5	Closed-source (larger tier)	lab_pr_hscore	Score	19.297800	True
+Claude Opus 5.5	claude-opus-5-5	Closed-source (larger tier)	lab_her2_score	Score	0.520000	False
+Claude Opus 5.5	claude-opus-5-5	Closed-source (larger tier)	rank4_tps_ignite	Score	0.200000	False
+Claude Opus 5.5	claude-opus-5-5	Closed-source (larger tier)	rank4_deepliif	Score	0.555556	False
+Claude Opus 5.5	claude-opus-5-5	Closed-source (larger tier)	rank6_er_lab	Score	0.213115	False
+Claude Opus 5.5	claude-opus-5-5	Closed-source (larger tier)	rank6_pr_lab	Score	0.000000	False
+Claude Opus 5.5	claude-opus-5-5	Closed-source (larger tier)	rank6_ki67_lab	Score	0.307692	False
+Claude Opus 5.5	claude-opus-5-5	Closed-source (larger tier)	kb_consistency_pairs	Know	1.000000	False
+Claude Opus 5.5	claude-opus-5-5	Closed-source (larger tier)	kb_none_or_tie	Know	0.940000	False
+Claude Opus 5.5	claude-opus-5-5	Closed-source (larger tier)	kb_pitfall	Know	0.920000	False
+Claude Opus 5.5	claude-opus-5-5	Closed-source (larger tier)	kb_panel_choice	Know	0.974684	False
+Claude Opus 5.5	claude-opus-5-5	Closed-source (larger tier)	kb_scoring_rules	Know	1.000000	False
+Claude Opus 5.5	claude-opus-5-5	Closed-source (larger tier)	kb_panel_reading	Know	0.980000	False
+Claude Opus 5.5	claude-opus-5-5	Closed-source (larger tier)	kb_two_step_chain	Know	1.000000	False
+Claude Opus 5.5	claude-opus-5-5	Closed-source (larger tier)	kb_immunoprofile	Know	0.960000	False
+Claude Opus 5.5	claude-opus-5-5	Closed-source (larger tier)	kb_marker_six_tumours	Know	0.940000	False
+Claude Opus 5.5	claude-opus-5-5	Closed-source (larger tier)	kb_scoring_cases	Know	0.957895	False
+GPT-5.6 Sol	gpt-5.6-sol	Closed-source (larger tier)	hpa_pair	Read	0.280000	False
+GPT-5.6 Sol	gpt-5.6-sol	Closed-source (larger tier)	restained_location_celltype	Read	0.670833	False
+GPT-5.6 Sol	gpt-5.6-sol	Closed-source (larger tier)	cellset_deepliif	Read	0.653333	False
+GPT-5.6 Sol	gpt-5.6-sol	Closed-source (larger tier)	cellset_lynsec	Read	0.666667	False
+GPT-5.6 Sol	gpt-5.6-sol	Closed-source (larger tier)	cellset_restained	Read	0.513333	False
+GPT-5.6 Sol	gpt-5.6-sol	Closed-source (larger tier)	tumourcell_ignite	Read	0.360000	False
+GPT-5.6 Sol	gpt-5.6-sol	Closed-source (larger tier)	pdl1_tps_ignite	Score	0.497920	False
+GPT-5.6 Sol	gpt-5.6-sol	Closed-source (larger tier)	declining_ignite	Score	0.645000	False
+GPT-5.6 Sol	gpt-5.6-sol	Closed-source (larger tier)	assess_pdl1_ignite	Score	0.447368	False
+GPT-5.6 Sol	gpt-5.6-sol	Closed-source (larger tier)	count_ignite	Score	0.040000	False
+GPT-5.6 Sol	gpt-5.6-sol	Closed-source (larger tier)	lab_er_percent	Score	9.612000	True
+GPT-5.6 Sol	gpt-5.6-sol	Closed-source (larger tier)	lab_pr_percent	Score	7.595000	True
+GPT-5.6 Sol	gpt-5.6-sol	Closed-source (larger tier)	lab_ki67_index	Score	8.639200	True
+GPT-5.6 Sol	gpt-5.6-sol	Closed-source (larger tier)	lab_er_hscore	Score	27.716600	True
+GPT-5.6 Sol	gpt-5.6-sol	Closed-source (larger tier)	lab_pr_hscore	Score	24.539800	True
+GPT-5.6 Sol	gpt-5.6-sol	Closed-source (larger tier)	lab_her2_score	Score	0.580000	False
+GPT-5.6 Sol	gpt-5.6-sol	Closed-source (larger tier)	rank4_tps_ignite	Score	0.400000	False
+GPT-5.6 Sol	gpt-5.6-sol	Closed-source (larger tier)	rank4_deepliif	Score	0.444444	False
+GPT-5.6 Sol	gpt-5.6-sol	Closed-source (larger tier)	rank6_er_lab	Score	0.114754	False
+GPT-5.6 Sol	gpt-5.6-sol	Closed-source (larger tier)	rank6_pr_lab	Score	0.080000	False
+GPT-5.6 Sol	gpt-5.6-sol	Closed-source (larger tier)	rank6_ki67_lab	Score	0.250000	False
+GPT-5.6 Sol	gpt-5.6-sol	Closed-source (larger tier)	kb_consistency_pairs	Know	0.940000	False
+GPT-5.6 Sol	gpt-5.6-sol	Closed-source (larger tier)	kb_none_or_tie	Know	0.890000	False
+GPT-5.6 Sol	gpt-5.6-sol	Closed-source (larger tier)	kb_pitfall	Know	0.910000	False
+GPT-5.6 Sol	gpt-5.6-sol	Closed-source (larger tier)	kb_panel_choice	Know	1.000000	False
+GPT-5.6 Sol	gpt-5.6-sol	Closed-source (larger tier)	kb_scoring_rules	Know	0.980000	False
+GPT-5.6 Sol	gpt-5.6-sol	Closed-source (larger tier)	kb_panel_reading	Know	0.940000	False
+GPT-5.6 Sol	gpt-5.6-sol	Closed-source (larger tier)	kb_two_step_chain	Know	1.000000	False
+GPT-5.6 Sol	gpt-5.6-sol	Closed-source (larger tier)	kb_immunoprofile	Know	0.860000	False
+GPT-5.6 Sol	gpt-5.6-sol	Closed-source (larger tier)	kb_marker_six_tumours	Know	0.870000	False
+GPT-5.6 Sol	gpt-5.6-sol	Closed-source (larger tier)	kb_scoring_cases	Know	0.936842	False
+Gemini 3.5 Flash	gemini-3.5-flash	Closed-source (larger tier)	hpa_pair	Read	0.440000	False
+Gemini 3.5 Flash	gemini-3.5-flash	Closed-source (larger tier)	restained_location_celltype	Read	0.912500	False
+Gemini 3.5 Flash	gemini-3.5-flash	Closed-source (larger tier)	cellset_deepliif	Read	0.613333	False
+Gemini 3.5 Flash	gemini-3.5-flash	Closed-source (larger tier)	cellset_lynsec	Read	0.593333	False
+Gemini 3.5 Flash	gemini-3.5-flash	Closed-source (larger tier)	cellset_restained	Read	0.673333	False
+Gemini 3.5 Flash	gemini-3.5-flash	Closed-source (larger tier)	tumourcell_ignite	Read	0.326667	False
+Gemini 3.5 Flash	gemini-3.5-flash	Closed-source (larger tier)	pdl1_tps_ignite	Score	0.524497	False
+Gemini 3.5 Flash	gemini-3.5-flash	Closed-source (larger tier)	declining_ignite	Score	0.680000	False
+Gemini 3.5 Flash	gemini-3.5-flash	Closed-source (larger tier)	assess_pdl1_ignite	Score	0.618421	False
+Gemini 3.5 Flash	gemini-3.5-flash	Closed-source (larger tier)	count_ignite	Score	0.040000	False
+Gemini 3.5 Flash	gemini-3.5-flash	Closed-source (larger tier)	lab_er_percent	Score	12.811200	True
+Gemini 3.5 Flash	gemini-3.5-flash	Closed-source (larger tier)	lab_pr_percent	Score	8.701800	True
+Gemini 3.5 Flash	gemini-3.5-flash	Closed-source (larger tier)	lab_ki67_index	Score	7.270000	True
+Gemini 3.5 Flash	gemini-3.5-flash	Closed-source (larger tier)	lab_er_hscore	Score	27.769000	True
+Gemini 3.5 Flash	gemini-3.5-flash	Closed-source (larger tier)	lab_pr_hscore	Score	24.813400	True
+Gemini 3.5 Flash	gemini-3.5-flash	Closed-source (larger tier)	lab_her2_score	Score	0.540000	False
+Gemini 3.5 Flash	gemini-3.5-flash	Closed-source (larger tier)	rank4_tps_ignite	Score	0.360000	False
+Gemini 3.5 Flash	gemini-3.5-flash	Closed-source (larger tier)	rank4_deepliif	Score	0.507937	False
+Gemini 3.5 Flash	gemini-3.5-flash	Closed-source (larger tier)	rank6_er_lab	Score	0.229508	False
+Gemini 3.5 Flash	gemini-3.5-flash	Closed-source (larger tier)	rank6_pr_lab	Score	0.040000	False
+Gemini 3.5 Flash	gemini-3.5-flash	Closed-source (larger tier)	rank6_ki67_lab	Score	0.192308	False
+Gemini 3.5 Flash	gemini-3.5-flash	Closed-source (larger tier)	kb_consistency_pairs	Know	0.940000	False
+Gemini 3.5 Flash	gemini-3.5-flash	Closed-source (larger tier)	kb_none_or_tie	Know	0.920000	False
+Gemini 3.5 Flash	gemini-3.5-flash	Closed-source (larger tier)	kb_pitfall	Know	0.840000	False
+Gemini 3.5 Flash	gemini-3.5-flash	Closed-source (larger tier)	kb_panel_choice	Know	0.886076	False
+Gemini 3.5 Flash	gemini-3.5-flash	Closed-source (larger tier)	kb_scoring_rules	Know	0.940000	False
+Gemini 3.5 Flash	gemini-3.5-flash	Closed-source (larger tier)	kb_panel_reading	Know	0.940000	False
+Gemini 3.5 Flash	gemini-3.5-flash	Closed-source (larger tier)	kb_two_step_chain	Know	0.989011	False
+Gemini 3.5 Flash	gemini-3.5-flash	Closed-source (larger tier)	kb_immunoprofile	Know	0.890000	False
+Gemini 3.5 Flash	gemini-3.5-flash	Closed-source (larger tier)	kb_marker_six_tumours	Know	0.860000	False
+Gemini 3.5 Flash	gemini-3.5-flash	Closed-source (larger tier)	kb_scoring_cases	Know	0.947368	False
+GLM-4.6V-Flash	GLM-4.6V-Flash	General	hpa_pair	Read	0.293333	False
+GLM-4.6V-Flash	GLM-4.6V-Flash	General	restained_location_celltype	Read	0.387500	False
+GLM-4.6V-Flash	GLM-4.6V-Flash	General	cellset_deepliif	Read	0.573333	False
+GLM-4.6V-Flash	GLM-4.6V-Flash	General	cellset_lynsec	Read	0.313333	False
+GLM-4.6V-Flash	GLM-4.6V-Flash	General	cellset_restained	Read	0.366667	False
+GLM-4.6V-Flash	GLM-4.6V-Flash	General	tumourcell_ignite	Read	0.173333	False
+GLM-4.6V-Flash	GLM-4.6V-Flash	General	pdl1_tps_ignite	Score	0.330276	False
+GLM-4.6V-Flash	GLM-4.6V-Flash	General	declining_ignite	Score	0.565000	False
+GLM-4.6V-Flash	GLM-4.6V-Flash	General	assess_pdl1_ignite	Score	0.328947	False
+GLM-4.6V-Flash	GLM-4.6V-Flash	General	count_ignite	Score	0.000000	False
+GLM-4.6V-Flash	GLM-4.6V-Flash	General	lab_er_percent	Score	9.296400	True
+GLM-4.6V-Flash	GLM-4.6V-Flash	General	lab_pr_percent	Score	9.306600	True
+GLM-4.6V-Flash	GLM-4.6V-Flash	General	lab_ki67_index	Score	15.556000	True
+GLM-4.6V-Flash	GLM-4.6V-Flash	General	lab_er_hscore	Score	174.472200	True
+GLM-4.6V-Flash	GLM-4.6V-Flash	General	lab_pr_hscore	Score	147.583800	True
+GLM-4.6V-Flash	GLM-4.6V-Flash	General	lab_her2_score	Score	0.540000	False
+GLM-4.6V-Flash	GLM-4.6V-Flash	General	rank4_tps_ignite	Score	0.360000	False
+GLM-4.6V-Flash	GLM-4.6V-Flash	General	rank4_deepliif	Score	0.333333	False
+GLM-4.6V-Flash	GLM-4.6V-Flash	General	rank6_er_lab	Score	0.098361	False
+GLM-4.6V-Flash	GLM-4.6V-Flash	General	rank6_pr_lab	Score	0.000000	False
+GLM-4.6V-Flash	GLM-4.6V-Flash	General	rank6_ki67_lab	Score	0.096154	False
+GLM-4.6V-Flash	GLM-4.6V-Flash	General	kb_consistency_pairs	Know	0.280000	False
+GLM-4.6V-Flash	GLM-4.6V-Flash	General	kb_none_or_tie	Know	0.370000	False
+GLM-4.6V-Flash	GLM-4.6V-Flash	General	kb_pitfall	Know	0.430000	False
+GLM-4.6V-Flash	GLM-4.6V-Flash	General	kb_panel_choice	Know	0.151899	False
+GLM-4.6V-Flash	GLM-4.6V-Flash	General	kb_scoring_rules	Know	0.240000	False
+GLM-4.6V-Flash	GLM-4.6V-Flash	General	kb_panel_reading	Know	0.390000	False
+GLM-4.6V-Flash	GLM-4.6V-Flash	General	kb_two_step_chain	Know	0.076923	False
+GLM-4.6V-Flash	GLM-4.6V-Flash	General	kb_immunoprofile	Know	0.220000	False
+GLM-4.6V-Flash	GLM-4.6V-Flash	General	kb_marker_six_tumours	Know	0.250000	False
+GLM-4.6V-Flash	GLM-4.6V-Flash	General	kb_scoring_cases	Know	0.410526	False
+Gemma-4-E4B-it	gemma-4-E4B-it	General	hpa_pair	Read	0.173333	False
+Gemma-4-E4B-it	gemma-4-E4B-it	General	restained_location_celltype	Read	0.158333	False
+Gemma-4-E4B-it	gemma-4-E4B-it	General	cellset_deepliif	Read	0.206667	False
+Gemma-4-E4B-it	gemma-4-E4B-it	General	cellset_lynsec	Read	0.066667	False
+Gemma-4-E4B-it	gemma-4-E4B-it	General	cellset_restained	Read	0.140000	False
+Gemma-4-E4B-it	gemma-4-E4B-it	General	tumourcell_ignite	Read	0.080000	False
+Gemma-4-E4B-it	gemma-4-E4B-it	General	pdl1_tps_ignite	Score	0.289579	False
+Gemma-4-E4B-it	gemma-4-E4B-it	General	declining_ignite	Score	0.500000	False
+Gemma-4-E4B-it	gemma-4-E4B-it	General	assess_pdl1_ignite	Score	0.184211	False
+Gemma-4-E4B-it	gemma-4-E4B-it	General	count_ignite	Score	0.000000	False
+Gemma-4-E4B-it	gemma-4-E4B-it	General	lab_er_percent	Score	18.201600	True
+Gemma-4-E4B-it	gemma-4-E4B-it	General	lab_pr_percent	Score	14.647000	True
+Gemma-4-E4B-it	gemma-4-E4B-it	General	lab_ki67_index	Score	12.494400	True
+Gemma-4-E4B-it	gemma-4-E4B-it	General	lab_er_hscore	Score	119.127400	True
+Gemma-4-E4B-it	gemma-4-E4B-it	General	lab_pr_hscore	Score	110.323400	True
+Gemma-4-E4B-it	gemma-4-E4B-it	General	lab_her2_score	Score	0.560000	False
+Gemma-4-E4B-it	gemma-4-E4B-it	General	rank4_tps_ignite	Score	0.360000	False
+Gemma-4-E4B-it	gemma-4-E4B-it	General	rank4_deepliif	Score	0.158730	False
+Gemma-4-E4B-it	gemma-4-E4B-it	General	rank6_er_lab	Score	0.147541	False
+Gemma-4-E4B-it	gemma-4-E4B-it	General	rank6_pr_lab	Score	0.080000	False
+Gemma-4-E4B-it	gemma-4-E4B-it	General	rank6_ki67_lab	Score	0.019231	False
+Gemma-4-E4B-it	gemma-4-E4B-it	General	kb_consistency_pairs	Know	0.200000	False
+Gemma-4-E4B-it	gemma-4-E4B-it	General	kb_none_or_tie	Know	0.340000	False
+Gemma-4-E4B-it	gemma-4-E4B-it	General	kb_pitfall	Know	0.330000	False
+Gemma-4-E4B-it	gemma-4-E4B-it	General	kb_panel_choice	Know	0.189873	False
+Gemma-4-E4B-it	gemma-4-E4B-it	General	kb_scoring_rules	Know	0.340000	False
+Gemma-4-E4B-it	gemma-4-E4B-it	General	kb_panel_reading	Know	0.280000	False
+Gemma-4-E4B-it	gemma-4-E4B-it	General	kb_two_step_chain	Know	0.340659	False
+Gemma-4-E4B-it	gemma-4-E4B-it	General	kb_immunoprofile	Know	0.120000	False
+Gemma-4-E4B-it	gemma-4-E4B-it	General	kb_marker_six_tumours	Know	0.160000	False
+Gemma-4-E4B-it	gemma-4-E4B-it	General	kb_scoring_cases	Know	0.347368	False
+InternVL3-8B	InternVL3-8B	General	hpa_pair	Read	0.026667	False
+InternVL3-8B	InternVL3-8B	General	restained_location_celltype	Read	0.250000	False
+InternVL3-8B	InternVL3-8B	General	cellset_deepliif	Read	0.333333	False
+InternVL3-8B	InternVL3-8B	General	cellset_lynsec	Read	0.120000	False
+InternVL3-8B	InternVL3-8B	General	cellset_restained	Read	0.113333	False
+InternVL3-8B	InternVL3-8B	General	tumourcell_ignite	Read	0.073333	False
+InternVL3-8B	InternVL3-8B	General	pdl1_tps_ignite	Score	0.146341	False
+InternVL3-8B	InternVL3-8B	General	declining_ignite	Score	0.500000	False
+InternVL3-8B	InternVL3-8B	General	assess_pdl1_ignite	Score	0.223684	False
+InternVL3-8B	InternVL3-8B	General	count_ignite	Score	0.000000	False
+InternVL3-8B	InternVL3-8B	General	lab_er_percent	Score	37.020400	True
+InternVL3-8B	InternVL3-8B	General	lab_pr_percent	Score	23.489000	True
+InternVL3-8B	InternVL3-8B	General	lab_ki67_index	Score	11.886000	True
+InternVL3-8B	InternVL3-8B	General	lab_er_hscore	Score	133.876600	True
+InternVL3-8B	InternVL3-8B	General	lab_pr_hscore	Score	133.280200	True
+InternVL3-8B	InternVL3-8B	General	lab_her2_score	Score	0.460000	False
+InternVL3-8B	InternVL3-8B	General	rank4_tps_ignite	Score	0.320000	False
+InternVL3-8B	InternVL3-8B	General	rank4_deepliif	Score	0.142857	False
+InternVL3-8B	InternVL3-8B	General	rank6_er_lab	Score	0.049180	False
+InternVL3-8B	InternVL3-8B	General	rank6_pr_lab	Score	0.040000	False
+InternVL3-8B	InternVL3-8B	General	rank6_ki67_lab	Score	0.057692	False
+InternVL3-8B	InternVL3-8B	General	kb_consistency_pairs	Know	0.200000	False
+InternVL3-8B	InternVL3-8B	General	kb_none_or_tie	Know	0.330000	False
+InternVL3-8B	InternVL3-8B	General	kb_pitfall	Know	0.360000	False
+InternVL3-8B	InternVL3-8B	General	kb_panel_choice	Know	0.025316	False
+InternVL3-8B	InternVL3-8B	General	kb_scoring_rules	Know	0.400000	False
+InternVL3-8B	InternVL3-8B	General	kb_panel_reading	Know	0.250000	False
+InternVL3-8B	InternVL3-8B	General	kb_two_step_chain	Know	0.010989	False
+InternVL3-8B	InternVL3-8B	General	kb_immunoprofile	Know	0.100000	False
+InternVL3-8B	InternVL3-8B	General	kb_marker_six_tumours	Know	0.150000	False
+InternVL3-8B	InternVL3-8B	General	kb_scoring_cases	Know	0.357895	False
+InternVL3.5-8B	InternVL3_5-8B	General	hpa_pair	Read	0.066667	False
+InternVL3.5-8B	InternVL3_5-8B	General	restained_location_celltype	Read	0.429167	False
+InternVL3.5-8B	InternVL3_5-8B	General	cellset_deepliif	Read	0.466667	False
+InternVL3.5-8B	InternVL3_5-8B	General	cellset_lynsec	Read	0.153333	False
+InternVL3.5-8B	InternVL3_5-8B	General	cellset_restained	Read	0.240000	False
+InternVL3.5-8B	InternVL3_5-8B	General	tumourcell_ignite	Read	0.140000	False
+InternVL3.5-8B	InternVL3_5-8B	General	pdl1_tps_ignite	Score	0.348906	False
+InternVL3.5-8B	InternVL3_5-8B	General	declining_ignite	Score	0.500000	False
+InternVL3.5-8B	InternVL3_5-8B	General	assess_pdl1_ignite	Score	0.394737	False
+InternVL3.5-8B	InternVL3_5-8B	General	count_ignite	Score	0.000000	False
+InternVL3.5-8B	InternVL3_5-8B	General	lab_er_percent	Score	24.334400	True
+InternVL3.5-8B	InternVL3_5-8B	General	lab_pr_percent	Score	18.929800	True
+InternVL3.5-8B	InternVL3_5-8B	General	lab_ki67_index	Score	8.590000	True
+InternVL3.5-8B	InternVL3_5-8B	General	lab_er_hscore	Score	100.037800	True
+InternVL3.5-8B	InternVL3_5-8B	General	lab_pr_hscore	Score	99.925000	True
+InternVL3.5-8B	InternVL3_5-8B	General	lab_her2_score	Score	0.600000	False
+InternVL3.5-8B	InternVL3_5-8B	General	rank4_tps_ignite	Score	0.280000	False
+InternVL3.5-8B	InternVL3_5-8B	General	rank4_deepliif	Score	0.269841	False
+InternVL3.5-8B	InternVL3_5-8B	General	rank6_er_lab	Score	0.180328	False
+InternVL3.5-8B	InternVL3_5-8B	General	rank6_pr_lab	Score	0.000000	False
+InternVL3.5-8B	InternVL3_5-8B	General	rank6_ki67_lab	Score	0.076923	False
+InternVL3.5-8B	InternVL3_5-8B	General	kb_consistency_pairs	Know	0.060000	False
+InternVL3.5-8B	InternVL3_5-8B	General	kb_none_or_tie	Know	0.200000	False
+InternVL3.5-8B	InternVL3_5-8B	General	kb_pitfall	Know	0.300000	False
+InternVL3.5-8B	InternVL3_5-8B	General	kb_panel_choice	Know	0.139241	False
+InternVL3.5-8B	InternVL3_5-8B	General	kb_scoring_rules	Know	0.280000	False
+InternVL3.5-8B	InternVL3_5-8B	General	kb_panel_reading	Know	0.120000	False
+InternVL3.5-8B	InternVL3_5-8B	General	kb_two_step_chain	Know	0.076923	False
+InternVL3.5-8B	InternVL3_5-8B	General	kb_immunoprofile	Know	0.190000	False
+InternVL3.5-8B	InternVL3_5-8B	General	kb_marker_six_tumours	Know	0.280000	False
+InternVL3.5-8B	InternVL3_5-8B	General	kb_scoring_cases	Know	0.442105	False
+LLaVA-v1.5-7B	llava-v1.5-7b	General	hpa_pair	Read	0.000000	False
+LLaVA-v1.5-7B	llava-v1.5-7b	General	restained_location_celltype	Read	0.000000	False
+LLaVA-v1.5-7B	llava-v1.5-7b	General	cellset_deepliif	Read	0.086667	False
+LLaVA-v1.5-7B	llava-v1.5-7b	General	cellset_lynsec	Read	0.073333	False
+LLaVA-v1.5-7B	llava-v1.5-7b	General	cellset_restained	Read	0.073333	False
+LLaVA-v1.5-7B	llava-v1.5-7b	General	tumourcell_ignite	Read	0.000000	False
+LLaVA-v1.5-7B	llava-v1.5-7b	General	pdl1_tps_ignite	Score	0.024691	False
+LLaVA-v1.5-7B	llava-v1.5-7b	General	declining_ignite	Score	0.500000	False
+LLaVA-v1.5-7B	llava-v1.5-7b	General	assess_pdl1_ignite	Score	0.000000	False
+LLaVA-v1.5-7B	llava-v1.5-7b	General	count_ignite	Score	0.000000	False
+LLaVA-v1.5-7B	llava-v1.5-7b	General	lab_er_percent	Score	38.376400	True
+LLaVA-v1.5-7B	llava-v1.5-7b	General	lab_pr_percent	Score	38.442600	True
+LLaVA-v1.5-7B	llava-v1.5-7b	General	lab_ki67_index	Score	34.816800	True
+LLaVA-v1.5-7B	llava-v1.5-7b	General	lab_er_hscore	Score	72.032300	True
+LLaVA-v1.5-7B	llava-v1.5-7b	General	lab_pr_hscore	Score	73.787700	True
+LLaVA-v1.5-7B	llava-v1.5-7b	General	lab_her2_score	Score	0.240000	False
+LLaVA-v1.5-7B	llava-v1.5-7b	General	rank4_tps_ignite	Score	0.000000	False
+LLaVA-v1.5-7B	llava-v1.5-7b	General	rank4_deepliif	Score	0.031746	False
+LLaVA-v1.5-7B	llava-v1.5-7b	General	rank6_er_lab	Score	0.000000	False
+LLaVA-v1.5-7B	llava-v1.5-7b	General	rank6_pr_lab	Score	0.000000	False
+LLaVA-v1.5-7B	llava-v1.5-7b	General	rank6_ki67_lab	Score	0.000000	False
+LLaVA-v1.5-7B	llava-v1.5-7b	General	kb_consistency_pairs	Know	0.020000	False
+LLaVA-v1.5-7B	llava-v1.5-7b	General	kb_none_or_tie	Know	0.340000	False
+LLaVA-v1.5-7B	llava-v1.5-7b	General	kb_pitfall	Know	0.270000	False
+LLaVA-v1.5-7B	llava-v1.5-7b	General	kb_panel_choice	Know	0.000000	False
+LLaVA-v1.5-7B	llava-v1.5-7b	General	kb_scoring_rules	Know	0.240000	False
+LLaVA-v1.5-7B	llava-v1.5-7b	General	kb_panel_reading	Know	0.100000	False
+LLaVA-v1.5-7B	llava-v1.5-7b	General	kb_two_step_chain	Know	0.010989	False
+LLaVA-v1.5-7B	llava-v1.5-7b	General	kb_immunoprofile	Know	0.050000	False
+LLaVA-v1.5-7B	llava-v1.5-7b	General	kb_marker_six_tumours	Know	0.010000	False
+LLaVA-v1.5-7B	llava-v1.5-7b	General	kb_scoring_cases	Know	0.221053	False
+MiniCPM-V-4.6	MiniCPM-V-4.6	General	hpa_pair	Read	0.000000	False
+MiniCPM-V-4.6	MiniCPM-V-4.6	General	restained_location_celltype	Read	0.250000	False
+MiniCPM-V-4.6	MiniCPM-V-4.6	General	cellset_deepliif	Read	0.160000	False
+MiniCPM-V-4.6	MiniCPM-V-4.6	General	cellset_lynsec	Read	0.093333	False
+MiniCPM-V-4.6	MiniCPM-V-4.6	General	cellset_restained	Read	0.133333	False
+MiniCPM-V-4.6	MiniCPM-V-4.6	General	tumourcell_ignite	Read	0.046667	False
+MiniCPM-V-4.6	MiniCPM-V-4.6	General	pdl1_tps_ignite	Score	0.073171	False
+MiniCPM-V-4.6	MiniCPM-V-4.6	General	declining_ignite	Score	0.500000	False
+MiniCPM-V-4.6	MiniCPM-V-4.6	General	assess_pdl1_ignite	Score	0.000000	False
+MiniCPM-V-4.6	MiniCPM-V-4.6	General	count_ignite	Score	0.000000	False
+MiniCPM-V-4.6	MiniCPM-V-4.6	General	lab_er_percent	Score	36.452800	True
+MiniCPM-V-4.6	MiniCPM-V-4.6	General	lab_pr_percent	Score	33.743800	True
+MiniCPM-V-4.6	MiniCPM-V-4.6	General	lab_ki67_index	Score	13.324600	True
+MiniCPM-V-4.6	MiniCPM-V-4.6	General	lab_er_hscore	Score	85.265600	True
+MiniCPM-V-4.6	MiniCPM-V-4.6	General	lab_pr_hscore	Score	90.916500	True
+MiniCPM-V-4.6	MiniCPM-V-4.6	General	lab_her2_score	Score	0.260000	False
+MiniCPM-V-4.6	MiniCPM-V-4.6	General	rank4_tps_ignite	Score	0.320000	False
+MiniCPM-V-4.6	MiniCPM-V-4.6	General	rank4_deepliif	Score	0.158730	False
+MiniCPM-V-4.6	MiniCPM-V-4.6	General	rank6_er_lab	Score	0.065574	False
+MiniCPM-V-4.6	MiniCPM-V-4.6	General	rank6_pr_lab	Score	0.000000	False
+MiniCPM-V-4.6	MiniCPM-V-4.6	General	rank6_ki67_lab	Score	0.038462	False
+MiniCPM-V-4.6	MiniCPM-V-4.6	General	kb_consistency_pairs	Know	0.080000	False
+MiniCPM-V-4.6	MiniCPM-V-4.6	General	kb_none_or_tie	Know	0.200000	False
+MiniCPM-V-4.6	MiniCPM-V-4.6	General	kb_pitfall	Know	0.250000	False
+MiniCPM-V-4.6	MiniCPM-V-4.6	General	kb_panel_choice	Know	0.012658	False
+MiniCPM-V-4.6	MiniCPM-V-4.6	General	kb_scoring_rules	Know	0.380000	False
+MiniCPM-V-4.6	MiniCPM-V-4.6	General	kb_panel_reading	Know	0.090000	False
+MiniCPM-V-4.6	MiniCPM-V-4.6	General	kb_two_step_chain	Know	0.000000	False
+MiniCPM-V-4.6	MiniCPM-V-4.6	General	kb_immunoprofile	Know	0.030000	False
+MiniCPM-V-4.6	MiniCPM-V-4.6	General	kb_marker_six_tumours	Know	0.040000	False
+MiniCPM-V-4.6	MiniCPM-V-4.6	General	kb_scoring_cases	Know	0.252632	False
+Qwen2.5-VL-7B-Instruct	Qwen2.5-VL-7B-Instruct	General	hpa_pair	Read	0.040000	False
+Qwen2.5-VL-7B-Instruct	Qwen2.5-VL-7B-Instruct	General	restained_location_celltype	Read	0.250000	False
+Qwen2.5-VL-7B-Instruct	Qwen2.5-VL-7B-Instruct	General	cellset_deepliif	Read	0.100000	False
+Qwen2.5-VL-7B-Instruct	Qwen2.5-VL-7B-Instruct	General	cellset_lynsec	Read	0.073333	False
+Qwen2.5-VL-7B-Instruct	Qwen2.5-VL-7B-Instruct	General	cellset_restained	Read	0.133333	False
+Qwen2.5-VL-7B-Instruct	Qwen2.5-VL-7B-Instruct	General	tumourcell_ignite	Read	0.066667	False
+Qwen2.5-VL-7B-Instruct	Qwen2.5-VL-7B-Instruct	General	pdl1_tps_ignite	Score	0.085516	False
+Qwen2.5-VL-7B-Instruct	Qwen2.5-VL-7B-Instruct	General	declining_ignite	Score	0.490000	False
+Qwen2.5-VL-7B-Instruct	Qwen2.5-VL-7B-Instruct	General	assess_pdl1_ignite	Score	0.000000	False
+Qwen2.5-VL-7B-Instruct	Qwen2.5-VL-7B-Instruct	General	count_ignite	Score	0.000000	False
+Qwen2.5-VL-7B-Instruct	Qwen2.5-VL-7B-Instruct	General	lab_er_percent	Score	28.341600	True
+Qwen2.5-VL-7B-Instruct	Qwen2.5-VL-7B-Instruct	General	lab_pr_percent	Score	21.517400	True
+Qwen2.5-VL-7B-Instruct	Qwen2.5-VL-7B-Instruct	General	lab_ki67_index	Score	19.139600	True
+Qwen2.5-VL-7B-Instruct	Qwen2.5-VL-7B-Instruct	General	lab_er_hscore	Score	111.369000	True
+Qwen2.5-VL-7B-Instruct	Qwen2.5-VL-7B-Instruct	General	lab_pr_hscore	Score	98.680200	True
+Qwen2.5-VL-7B-Instruct	Qwen2.5-VL-7B-Instruct	General	lab_her2_score	Score	0.420000	False
+Qwen2.5-VL-7B-Instruct	Qwen2.5-VL-7B-Instruct	General	rank4_tps_ignite	Score	0.520000	False
+Qwen2.5-VL-7B-Instruct	Qwen2.5-VL-7B-Instruct	General	rank4_deepliif	Score	0.126984	False
+Qwen2.5-VL-7B-Instruct	Qwen2.5-VL-7B-Instruct	General	rank6_er_lab	Score	0.065574	False
+Qwen2.5-VL-7B-Instruct	Qwen2.5-VL-7B-Instruct	General	rank6_pr_lab	Score	0.000000	False
+Qwen2.5-VL-7B-Instruct	Qwen2.5-VL-7B-Instruct	General	rank6_ki67_lab	Score	0.038462	False
+Qwen2.5-VL-7B-Instruct	Qwen2.5-VL-7B-Instruct	General	kb_consistency_pairs	Know	0.220000	False
+Qwen2.5-VL-7B-Instruct	Qwen2.5-VL-7B-Instruct	General	kb_none_or_tie	Know	0.380000	False
+Qwen2.5-VL-7B-Instruct	Qwen2.5-VL-7B-Instruct	General	kb_pitfall	Know	0.300000	False
+Qwen2.5-VL-7B-Instruct	Qwen2.5-VL-7B-Instruct	General	kb_panel_choice	Know	0.025316	False
+Qwen2.5-VL-7B-Instruct	Qwen2.5-VL-7B-Instruct	General	kb_scoring_rules	Know	0.360000	False
+Qwen2.5-VL-7B-Instruct	Qwen2.5-VL-7B-Instruct	General	kb_panel_reading	Know	0.170000	False
+Qwen2.5-VL-7B-Instruct	Qwen2.5-VL-7B-Instruct	General	kb_two_step_chain	Know	0.010989	False
+Qwen2.5-VL-7B-Instruct	Qwen2.5-VL-7B-Instruct	General	kb_immunoprofile	Know	0.110000	False
+Qwen2.5-VL-7B-Instruct	Qwen2.5-VL-7B-Instruct	General	kb_marker_six_tumours	Know	0.110000	False
+Qwen2.5-VL-7B-Instruct	Qwen2.5-VL-7B-Instruct	General	kb_scoring_cases	Know	0.347368	False
+Qwen3-VL-8B-Instruct	Qwen3-VL-8B-Instruct	General	hpa_pair	Read	0.040000	False
+Qwen3-VL-8B-Instruct	Qwen3-VL-8B-Instruct	General	restained_location_celltype	Read	0.341667	False
+Qwen3-VL-8B-Instruct	Qwen3-VL-8B-Instruct	General	cellset_deepliif	Read	0.506667	False
+Qwen3-VL-8B-Instruct	Qwen3-VL-8B-Instruct	General	cellset_lynsec	Read	0.106667	False
+Qwen3-VL-8B-Instruct	Qwen3-VL-8B-Instruct	General	cellset_restained	Read	0.206667	False
+Qwen3-VL-8B-Instruct	Qwen3-VL-8B-Instruct	General	tumourcell_ignite	Read	0.080000	False
+Qwen3-VL-8B-Instruct	Qwen3-VL-8B-Instruct	General	pdl1_tps_ignite	Score	0.339618	False
+Qwen3-VL-8B-Instruct	Qwen3-VL-8B-Instruct	General	declining_ignite	Score	0.500000	False
+Qwen3-VL-8B-Instruct	Qwen3-VL-8B-Instruct	General	assess_pdl1_ignite	Score	0.052632	False
+Qwen3-VL-8B-Instruct	Qwen3-VL-8B-Instruct	General	count_ignite	Score	0.000000	False
+Qwen3-VL-8B-Instruct	Qwen3-VL-8B-Instruct	General	lab_er_percent	Score	27.606400	True
+Qwen3-VL-8B-Instruct	Qwen3-VL-8B-Instruct	General	lab_pr_percent	Score	17.803000	True
+Qwen3-VL-8B-Instruct	Qwen3-VL-8B-Instruct	General	lab_ki67_index	Score	20.568800	True
+Qwen3-VL-8B-Instruct	Qwen3-VL-8B-Instruct	General	lab_er_hscore	Score	126.537800	True
+Qwen3-VL-8B-Instruct	Qwen3-VL-8B-Instruct	General	lab_pr_hscore	Score	99.804600	True
+Qwen3-VL-8B-Instruct	Qwen3-VL-8B-Instruct	General	lab_her2_score	Score	0.560000	False
+Qwen3-VL-8B-Instruct	Qwen3-VL-8B-Instruct	General	rank4_tps_ignite	Score	0.400000	False
+Qwen3-VL-8B-Instruct	Qwen3-VL-8B-Instruct	General	rank4_deepliif	Score	0.238095	False
+Qwen3-VL-8B-Instruct	Qwen3-VL-8B-Instruct	General	rank6_er_lab	Score	0.245902	False
+Qwen3-VL-8B-Instruct	Qwen3-VL-8B-Instruct	General	rank6_pr_lab	Score	0.080000	False
+Qwen3-VL-8B-Instruct	Qwen3-VL-8B-Instruct	General	rank6_ki67_lab	Score	0.057692	False
+Qwen3-VL-8B-Instruct	Qwen3-VL-8B-Instruct	General	kb_consistency_pairs	Know	0.420000	False
+Qwen3-VL-8B-Instruct	Qwen3-VL-8B-Instruct	General	kb_none_or_tie	Know	0.330000	False
+Qwen3-VL-8B-Instruct	Qwen3-VL-8B-Instruct	General	kb_pitfall	Know	0.360000	False
+Qwen3-VL-8B-Instruct	Qwen3-VL-8B-Instruct	General	kb_panel_choice	Know	0.164557	False
+Qwen3-VL-8B-Instruct	Qwen3-VL-8B-Instruct	General	kb_scoring_rules	Know	0.280000	False
+Qwen3-VL-8B-Instruct	Qwen3-VL-8B-Instruct	General	kb_panel_reading	Know	0.300000	False
+Qwen3-VL-8B-Instruct	Qwen3-VL-8B-Instruct	General	kb_two_step_chain	Know	0.164835	False
+Qwen3-VL-8B-Instruct	Qwen3-VL-8B-Instruct	General	kb_immunoprofile	Know	0.160000	False
+Qwen3-VL-8B-Instruct	Qwen3-VL-8B-Instruct	General	kb_marker_six_tumours	Know	0.200000	False
+Qwen3-VL-8B-Instruct	Qwen3-VL-8B-Instruct	General	kb_scoring_cases	Know	0.442105	False
+Qwen3.5-9B	Qwen3.5-9B	General	hpa_pair	Read	0.280000	False
+Qwen3.5-9B	Qwen3.5-9B	General	restained_location_celltype	Read	0.454167	False
+Qwen3.5-9B	Qwen3.5-9B	General	cellset_deepliif	Read	0.593333	False
+Qwen3.5-9B	Qwen3.5-9B	General	cellset_lynsec	Read	0.346667	False
+Qwen3.5-9B	Qwen3.5-9B	General	cellset_restained	Read	0.346667	False
+Qwen3.5-9B	Qwen3.5-9B	General	tumourcell_ignite	Read	0.166667	False
+Qwen3.5-9B	Qwen3.5-9B	General	pdl1_tps_ignite	Score	0.563946	False
+Qwen3.5-9B	Qwen3.5-9B	General	declining_ignite	Score	0.540000	False
+Qwen3.5-9B	Qwen3.5-9B	General	assess_pdl1_ignite	Score	0.500000	False
+Qwen3.5-9B	Qwen3.5-9B	General	count_ignite	Score	0.006667	False
+Qwen3.5-9B	Qwen3.5-9B	General	lab_er_percent	Score	17.017200	True
+Qwen3.5-9B	Qwen3.5-9B	General	lab_pr_percent	Score	18.819400	True
+Qwen3.5-9B	Qwen3.5-9B	General	lab_ki67_index	Score	11.087600	True
+Qwen3.5-9B	Qwen3.5-9B	General	lab_er_hscore	Score	32.950200	True
+Qwen3.5-9B	Qwen3.5-9B	General	lab_pr_hscore	Score	35.097400	True
+Qwen3.5-9B	Qwen3.5-9B	General	lab_her2_score	Score	0.500000	False
+Qwen3.5-9B	Qwen3.5-9B	General	rank4_tps_ignite	Score	0.320000	False
+Qwen3.5-9B	Qwen3.5-9B	General	rank4_deepliif	Score	0.349206	False
+Qwen3.5-9B	Qwen3.5-9B	General	rank6_er_lab	Score	0.163934	False
+Qwen3.5-9B	Qwen3.5-9B	General	rank6_pr_lab	Score	0.000000	False
+Qwen3.5-9B	Qwen3.5-9B	General	rank6_ki67_lab	Score	0.096154	False
+Qwen3.5-9B	Qwen3.5-9B	General	kb_consistency_pairs	Know	0.420000	False
+Qwen3.5-9B	Qwen3.5-9B	General	kb_none_or_tie	Know	0.410000	False
+Qwen3.5-9B	Qwen3.5-9B	General	kb_pitfall	Know	0.490000	False
+Qwen3.5-9B	Qwen3.5-9B	General	kb_panel_choice	Know	0.164557	False
+Qwen3.5-9B	Qwen3.5-9B	General	kb_scoring_rules	Know	0.400000	False
+Qwen3.5-9B	Qwen3.5-9B	General	kb_panel_reading	Know	0.430000	False
+Qwen3.5-9B	Qwen3.5-9B	General	kb_two_step_chain	Know	0.307692	False
+Qwen3.5-9B	Qwen3.5-9B	General	kb_immunoprofile	Know	0.340000	False
+Qwen3.5-9B	Qwen3.5-9B	General	kb_marker_six_tumours	Know	0.360000	False
+Qwen3.5-9B	Qwen3.5-9B	General	kb_scoring_cases	Know	0.536842	False
+HuatuoGPT-3-9B	HuatuoGPT-3-9B	Medical	hpa_pair	Read	0.240000	False
+HuatuoGPT-3-9B	HuatuoGPT-3-9B	Medical	restained_location_celltype	Read	0.529167	False
+HuatuoGPT-3-9B	HuatuoGPT-3-9B	Medical	cellset_deepliif	Read	0.600000	False
+HuatuoGPT-3-9B	HuatuoGPT-3-9B	Medical	cellset_lynsec	Read	0.313333	False
+HuatuoGPT-3-9B	HuatuoGPT-3-9B	Medical	cellset_restained	Read	0.306667	False
+HuatuoGPT-3-9B	HuatuoGPT-3-9B	Medical	tumourcell_ignite	Read	0.160000	False
+HuatuoGPT-3-9B	HuatuoGPT-3-9B	Medical	pdl1_tps_ignite	Score	0.549944	False
+HuatuoGPT-3-9B	HuatuoGPT-3-9B	Medical	declining_ignite	Score	0.605000	False
+HuatuoGPT-3-9B	HuatuoGPT-3-9B	Medical	assess_pdl1_ignite	Score	0.539474	False
+HuatuoGPT-3-9B	HuatuoGPT-3-9B	Medical	count_ignite	Score	0.013333	False
+HuatuoGPT-3-9B	HuatuoGPT-3-9B	Medical	lab_er_percent	Score	18.486800	True
+HuatuoGPT-3-9B	HuatuoGPT-3-9B	Medical	lab_pr_percent	Score	15.781800	True
+HuatuoGPT-3-9B	HuatuoGPT-3-9B	Medical	lab_ki67_index	Score	10.351600	True
+HuatuoGPT-3-9B	HuatuoGPT-3-9B	Medical	lab_er_hscore	Score	37.454200	True
+HuatuoGPT-3-9B	HuatuoGPT-3-9B	Medical	lab_pr_hscore	Score	31.729800	True
+HuatuoGPT-3-9B	HuatuoGPT-3-9B	Medical	lab_her2_score	Score	0.500000	False
+HuatuoGPT-3-9B	HuatuoGPT-3-9B	Medical	rank4_tps_ignite	Score	0.360000	False
+HuatuoGPT-3-9B	HuatuoGPT-3-9B	Medical	rank4_deepliif	Score	0.349206	False
+HuatuoGPT-3-9B	HuatuoGPT-3-9B	Medical	rank6_er_lab	Score	0.147541	False
+HuatuoGPT-3-9B	HuatuoGPT-3-9B	Medical	rank6_pr_lab	Score	0.000000	False
+HuatuoGPT-3-9B	HuatuoGPT-3-9B	Medical	rank6_ki67_lab	Score	0.134615	False
+HuatuoGPT-3-9B	HuatuoGPT-3-9B	Medical	kb_consistency_pairs	Know	0.360000	False
+HuatuoGPT-3-9B	HuatuoGPT-3-9B	Medical	kb_none_or_tie	Know	0.380000	False
+HuatuoGPT-3-9B	HuatuoGPT-3-9B	Medical	kb_pitfall	Know	0.490000	False
+HuatuoGPT-3-9B	HuatuoGPT-3-9B	Medical	kb_panel_choice	Know	0.088608	False
+HuatuoGPT-3-9B	HuatuoGPT-3-9B	Medical	kb_scoring_rules	Know	0.340000	False
+HuatuoGPT-3-9B	HuatuoGPT-3-9B	Medical	kb_panel_reading	Know	0.400000	False
+HuatuoGPT-3-9B	HuatuoGPT-3-9B	Medical	kb_two_step_chain	Know	0.296703	False
+HuatuoGPT-3-9B	HuatuoGPT-3-9B	Medical	kb_immunoprofile	Know	0.340000	False
+HuatuoGPT-3-9B	HuatuoGPT-3-9B	Medical	kb_marker_six_tumours	Know	0.380000	False
+HuatuoGPT-3-9B	HuatuoGPT-3-9B	Medical	kb_scoring_cases	Know	0.484211	False
+LLaVA-Med-v1.5-Mistral-7B	llava-med-v1.5-mistral-7b	Medical	hpa_pair	Read	0.000000	False
+LLaVA-Med-v1.5-Mistral-7B	llava-med-v1.5-mistral-7b	Medical	restained_location_celltype	Read	0.183333	False
+LLaVA-Med-v1.5-Mistral-7B	llava-med-v1.5-mistral-7b	Medical	cellset_deepliif	Read	0.013333	False
+LLaVA-Med-v1.5-Mistral-7B	llava-med-v1.5-mistral-7b	Medical	cellset_lynsec	Read	0.000000	False
+LLaVA-Med-v1.5-Mistral-7B	llava-med-v1.5-mistral-7b	Medical	cellset_restained	Read	0.033333	False
+LLaVA-Med-v1.5-Mistral-7B	llava-med-v1.5-mistral-7b	Medical	tumourcell_ignite	Read	0.020000	False
+LLaVA-Med-v1.5-Mistral-7B	llava-med-v1.5-mistral-7b	Medical	pdl1_tps_ignite	Score	0.271605	False
+LLaVA-Med-v1.5-Mistral-7B	llava-med-v1.5-mistral-7b	Medical	declining_ignite	Score	0.045000	False
+LLaVA-Med-v1.5-Mistral-7B	llava-med-v1.5-mistral-7b	Medical	assess_pdl1_ignite	Score	0.000000	False
+LLaVA-Med-v1.5-Mistral-7B	llava-med-v1.5-mistral-7b	Medical	count_ignite	Score	0.000000	False
+LLaVA-Med-v1.5-Mistral-7B	llava-med-v1.5-mistral-7b	Medical	lab_er_percent	Score	65.344800	True
+LLaVA-Med-v1.5-Mistral-7B	llava-med-v1.5-mistral-7b	Medical	lab_pr_percent	Score	66.544600	True
+LLaVA-Med-v1.5-Mistral-7B	llava-med-v1.5-mistral-7b	Medical	lab_ki67_index	Score	30.070400	True
+LLaVA-Med-v1.5-Mistral-7B	llava-med-v1.5-mistral-7b	Medical	lab_er_hscore	Score	65.817800	True
+LLaVA-Med-v1.5-Mistral-7B	llava-med-v1.5-mistral-7b	Medical	lab_pr_hscore	Score	69.401400	True
+LLaVA-Med-v1.5-Mistral-7B	llava-med-v1.5-mistral-7b	Medical	lab_her2_score	Score	0.260000	False
+LLaVA-Med-v1.5-Mistral-7B	llava-med-v1.5-mistral-7b	Medical	rank4_tps_ignite	Score	0.000000	False
+LLaVA-Med-v1.5-Mistral-7B	llava-med-v1.5-mistral-7b	Medical	rank4_deepliif	Score	0.063492	False
+LLaVA-Med-v1.5-Mistral-7B	llava-med-v1.5-mistral-7b	Medical	rank6_er_lab	Score	0.000000	False
+LLaVA-Med-v1.5-Mistral-7B	llava-med-v1.5-mistral-7b	Medical	rank6_pr_lab	Score	0.000000	False
+LLaVA-Med-v1.5-Mistral-7B	llava-med-v1.5-mistral-7b	Medical	rank6_ki67_lab	Score	0.000000	False
+LLaVA-Med-v1.5-Mistral-7B	llava-med-v1.5-mistral-7b	Medical	kb_consistency_pairs	Know	0.020000	False
+LLaVA-Med-v1.5-Mistral-7B	llava-med-v1.5-mistral-7b	Medical	kb_none_or_tie	Know	0.320000	False
+LLaVA-Med-v1.5-Mistral-7B	llava-med-v1.5-mistral-7b	Medical	kb_pitfall	Know	0.300000	False
+LLaVA-Med-v1.5-Mistral-7B	llava-med-v1.5-mistral-7b	Medical	kb_panel_choice	Know	0.012658	False
+LLaVA-Med-v1.5-Mistral-7B	llava-med-v1.5-mistral-7b	Medical	kb_scoring_rules	Know	0.140000	False
+LLaVA-Med-v1.5-Mistral-7B	llava-med-v1.5-mistral-7b	Medical	kb_panel_reading	Know	0.060000	False
+LLaVA-Med-v1.5-Mistral-7B	llava-med-v1.5-mistral-7b	Medical	kb_two_step_chain	Know	0.010989	False
+LLaVA-Med-v1.5-Mistral-7B	llava-med-v1.5-mistral-7b	Medical	kb_immunoprofile	Know	0.040000	False
+LLaVA-Med-v1.5-Mistral-7B	llava-med-v1.5-mistral-7b	Medical	kb_marker_six_tumours	Know	0.050000	False
+LLaVA-Med-v1.5-Mistral-7B	llava-med-v1.5-mistral-7b	Medical	kb_scoring_cases	Know	0.168421	False
+Lingshu-I-8B	Lingshu-I-8B	Medical	hpa_pair	Read	0.026667	False
+Lingshu-I-8B	Lingshu-I-8B	Medical	restained_location_celltype	Read	0.254167	False
+Lingshu-I-8B	Lingshu-I-8B	Medical	cellset_deepliif	Read	0.286667	False
+Lingshu-I-8B	Lingshu-I-8B	Medical	cellset_lynsec	Read	0.066667	False
+Lingshu-I-8B	Lingshu-I-8B	Medical	cellset_restained	Read	0.140000	False
+Lingshu-I-8B	Lingshu-I-8B	Medical	tumourcell_ignite	Read	0.133333	False
+Lingshu-I-8B	Lingshu-I-8B	Medical	pdl1_tps_ignite	Score	0.204990	False
+Lingshu-I-8B	Lingshu-I-8B	Medical	declining_ignite	Score	0.500000	False
+Lingshu-I-8B	Lingshu-I-8B	Medical	assess_pdl1_ignite	Score	0.407895	False
+Lingshu-I-8B	Lingshu-I-8B	Medical	count_ignite	Score	0.000000	False
+Lingshu-I-8B	Lingshu-I-8B	Medical	lab_er_percent	Score	7.244800	True
+Lingshu-I-8B	Lingshu-I-8B	Medical	lab_pr_percent	Score	6.240600	True
+Lingshu-I-8B	Lingshu-I-8B	Medical	lab_ki67_index	Score	8.968400	True
+Lingshu-I-8B	Lingshu-I-8B	Medical	lab_er_hscore	Score	83.772600	True
+Lingshu-I-8B	Lingshu-I-8B	Medical	lab_pr_hscore	Score	86.327800	True
+Lingshu-I-8B	Lingshu-I-8B	Medical	lab_her2_score	Score	0.460000	False
+Lingshu-I-8B	Lingshu-I-8B	Medical	rank4_tps_ignite	Score	0.400000	False
+Lingshu-I-8B	Lingshu-I-8B	Medical	rank4_deepliif	Score	0.317460	False
+Lingshu-I-8B	Lingshu-I-8B	Medical	rank6_er_lab	Score	0.131148	False
+Lingshu-I-8B	Lingshu-I-8B	Medical	rank6_pr_lab	Score	0.000000	False
+Lingshu-I-8B	Lingshu-I-8B	Medical	rank6_ki67_lab	Score	0.019231	False
+Lingshu-I-8B	Lingshu-I-8B	Medical	kb_consistency_pairs	Know	0.200000	False
+Lingshu-I-8B	Lingshu-I-8B	Medical	kb_none_or_tie	Know	0.210000	False
+Lingshu-I-8B	Lingshu-I-8B	Medical	kb_pitfall	Know	0.390000	False
+Lingshu-I-8B	Lingshu-I-8B	Medical	kb_panel_choice	Know	0.063291	False
+Lingshu-I-8B	Lingshu-I-8B	Medical	kb_scoring_rules	Know	0.400000	False
+Lingshu-I-8B	Lingshu-I-8B	Medical	kb_panel_reading	Know	0.260000	False
+Lingshu-I-8B	Lingshu-I-8B	Medical	kb_two_step_chain	Know	0.054945	False
+Lingshu-I-8B	Lingshu-I-8B	Medical	kb_immunoprofile	Know	0.130000	False
+Lingshu-I-8B	Lingshu-I-8B	Medical	kb_marker_six_tumours	Know	0.160000	False
+Lingshu-I-8B	Lingshu-I-8B	Medical	kb_scoring_cases	Know	0.263158	False
+MedGemma-1.5-4B-it	medgemma-1.5-4b-it	Medical	hpa_pair	Read	0.040000	False
+MedGemma-1.5-4B-it	medgemma-1.5-4b-it	Medical	restained_location_celltype	Read	0.250000	False
+MedGemma-1.5-4B-it	medgemma-1.5-4b-it	Medical	cellset_deepliif	Read	0.120000	False
+MedGemma-1.5-4B-it	medgemma-1.5-4b-it	Medical	cellset_lynsec	Read	0.046667	False
+MedGemma-1.5-4B-it	medgemma-1.5-4b-it	Medical	cellset_restained	Read	0.073333	False
+MedGemma-1.5-4B-it	medgemma-1.5-4b-it	Medical	tumourcell_ignite	Read	0.006667	False
+MedGemma-1.5-4B-it	medgemma-1.5-4b-it	Medical	pdl1_tps_ignite	Score	0.150746	False
+MedGemma-1.5-4B-it	medgemma-1.5-4b-it	Medical	declining_ignite	Score	0.525000	False
+MedGemma-1.5-4B-it	medgemma-1.5-4b-it	Medical	assess_pdl1_ignite	Score	0.000000	False
+MedGemma-1.5-4B-it	medgemma-1.5-4b-it	Medical	count_ignite	Score	0.000000	False
+MedGemma-1.5-4B-it	medgemma-1.5-4b-it	Medical	lab_er_percent	Score	64.506400	True
+MedGemma-1.5-4B-it	medgemma-1.5-4b-it	Medical	lab_pr_percent	Score	64.044600	True
+MedGemma-1.5-4B-it	medgemma-1.5-4b-it	Medical	lab_ki67_index	Score	54.491200	True
+MedGemma-1.5-4B-it	medgemma-1.5-4b-it	Medical	lab_er_hscore	Score	102.687500	True
+MedGemma-1.5-4B-it	medgemma-1.5-4b-it	Medical	lab_pr_hscore	Score	114.062500	True
+MedGemma-1.5-4B-it	medgemma-1.5-4b-it	Medical	lab_her2_score	Score	0.240000	False
+MedGemma-1.5-4B-it	medgemma-1.5-4b-it	Medical	rank4_tps_ignite	Score	0.120000	False
+MedGemma-1.5-4B-it	medgemma-1.5-4b-it	Medical	rank4_deepliif	Score	0.095238	False
+MedGemma-1.5-4B-it	medgemma-1.5-4b-it	Medical	rank6_er_lab	Score	0.049180	False
+MedGemma-1.5-4B-it	medgemma-1.5-4b-it	Medical	rank6_pr_lab	Score	0.000000	False
+MedGemma-1.5-4B-it	medgemma-1.5-4b-it	Medical	rank6_ki67_lab	Score	0.000000	False
+MedGemma-1.5-4B-it	medgemma-1.5-4b-it	Medical	kb_consistency_pairs	Know	0.260000	False
+MedGemma-1.5-4B-it	medgemma-1.5-4b-it	Medical	kb_none_or_tie	Know	0.330000	False
+MedGemma-1.5-4B-it	medgemma-1.5-4b-it	Medical	kb_pitfall	Know	0.370000	False
+MedGemma-1.5-4B-it	medgemma-1.5-4b-it	Medical	kb_panel_choice	Know	0.113924	False
+MedGemma-1.5-4B-it	medgemma-1.5-4b-it	Medical	kb_scoring_rules	Know	0.260000	False
+MedGemma-1.5-4B-it	medgemma-1.5-4b-it	Medical	kb_panel_reading	Know	0.190000	False
+MedGemma-1.5-4B-it	medgemma-1.5-4b-it	Medical	kb_two_step_chain	Know	0.076923	False
+MedGemma-1.5-4B-it	medgemma-1.5-4b-it	Medical	kb_immunoprofile	Know	0.220000	False
+MedGemma-1.5-4B-it	medgemma-1.5-4b-it	Medical	kb_marker_six_tumours	Know	0.180000	False
+MedGemma-1.5-4B-it	medgemma-1.5-4b-it	Medical	kb_scoring_cases	Know	0.147368	False
+OctoMed-8B	OctoMed-8B	Medical	hpa_pair	Read	0.066667	False
+OctoMed-8B	OctoMed-8B	Medical	restained_location_celltype	Read	0.195833	False
+OctoMed-8B	OctoMed-8B	Medical	cellset_deepliif	Read	0.393333	False
+OctoMed-8B	OctoMed-8B	Medical	cellset_lynsec	Read	0.113333	False
+OctoMed-8B	OctoMed-8B	Medical	cellset_restained	Read	0.186667	False
+OctoMed-8B	OctoMed-8B	Medical	tumourcell_ignite	Read	0.133333	False
+OctoMed-8B	OctoMed-8B	Medical	pdl1_tps_ignite	Score	0.024467	False
+OctoMed-8B	OctoMed-8B	Medical	declining_ignite	Score	0.305000	False
+OctoMed-8B	OctoMed-8B	Medical	assess_pdl1_ignite	Score	0.105263	False
+OctoMed-8B	OctoMed-8B	Medical	count_ignite	Score	0.000000	False
+OctoMed-8B	OctoMed-8B	Medical	lab_er_percent	Score	34.265800	True
+OctoMed-8B	OctoMed-8B	Medical	lab_pr_percent	Score	34.291500	True
+OctoMed-8B	OctoMed-8B	Medical	lab_ki67_index	Score	18.614900	True
+OctoMed-8B	OctoMed-8B	Medical	lab_er_hscore	Score	105.621000	True
+OctoMed-8B	OctoMed-8B	Medical	lab_pr_hscore	Score	119.786100	True
+OctoMed-8B	OctoMed-8B	Medical	lab_her2_score	Score	0.480000	False
+OctoMed-8B	OctoMed-8B	Medical	rank4_tps_ignite	Score	0.280000	False
+OctoMed-8B	OctoMed-8B	Medical	rank4_deepliif	Score	0.206349	False
+OctoMed-8B	OctoMed-8B	Medical	rank6_er_lab	Score	0.032787	False
+OctoMed-8B	OctoMed-8B	Medical	rank6_pr_lab	Score	0.000000	False
+OctoMed-8B	OctoMed-8B	Medical	rank6_ki67_lab	Score	0.057692	False
+OctoMed-8B	OctoMed-8B	Medical	kb_consistency_pairs	Know	0.320000	False
+OctoMed-8B	OctoMed-8B	Medical	kb_none_or_tie	Know	0.470000	False
+OctoMed-8B	OctoMed-8B	Medical	kb_pitfall	Know	0.420000	False
+OctoMed-8B	OctoMed-8B	Medical	kb_panel_choice	Know	0.253165	False
+OctoMed-8B	OctoMed-8B	Medical	kb_scoring_rules	Know	0.420000	False
+OctoMed-8B	OctoMed-8B	Medical	kb_panel_reading	Know	0.290000	False
+OctoMed-8B	OctoMed-8B	Medical	kb_two_step_chain	Know	0.164835	False
+OctoMed-8B	OctoMed-8B	Medical	kb_immunoprofile	Know	0.290000	False
+OctoMed-8B	OctoMed-8B	Medical	kb_marker_six_tumours	Know	0.330000	False
+OctoMed-8B	OctoMed-8B	Medical	kb_scoring_cases	Know	0.368421	False
+Gemma-4-12B-it	gemma-4-12B-it	Open, larger (12-32B)	hpa_pair	Read	0.280000	False
+Gemma-4-12B-it	gemma-4-12B-it	Open, larger (12-32B)	restained_location_celltype	Read	0.775000	False
+Gemma-4-12B-it	gemma-4-12B-it	Open, larger (12-32B)	cellset_deepliif	Read	0.533333	False
+Gemma-4-12B-it	gemma-4-12B-it	Open, larger (12-32B)	cellset_lynsec	Read	0.173333	False
+Gemma-4-12B-it	gemma-4-12B-it	Open, larger (12-32B)	cellset_restained	Read	0.333333	False
+Gemma-4-12B-it	gemma-4-12B-it	Open, larger (12-32B)	tumourcell_ignite	Read	0.293333	False
+Gemma-4-12B-it	gemma-4-12B-it	Open, larger (12-32B)	pdl1_tps_ignite	Score	0.359059	False
+Gemma-4-12B-it	gemma-4-12B-it	Open, larger (12-32B)	declining_ignite	Score	0.525000	False
+Gemma-4-12B-it	gemma-4-12B-it	Open, larger (12-32B)	assess_pdl1_ignite	Score	0.276316	False
+Gemma-4-12B-it	gemma-4-12B-it	Open, larger (12-32B)	count_ignite	Score	0.026667	False
+Gemma-4-12B-it	gemma-4-12B-it	Open, larger (12-32B)	lab_er_percent	Score	8.795200	True
+Gemma-4-12B-it	gemma-4-12B-it	Open, larger (12-32B)	lab_pr_percent	Score	7.431400	True
+Gemma-4-12B-it	gemma-4-12B-it	Open, larger (12-32B)	lab_ki67_index	Score	8.021600	True
+Gemma-4-12B-it	gemma-4-12B-it	Open, larger (12-32B)	lab_er_hscore	Score	36.935400	True
+Gemma-4-12B-it	gemma-4-12B-it	Open, larger (12-32B)	lab_pr_hscore	Score	28.785000	True
+Gemma-4-12B-it	gemma-4-12B-it	Open, larger (12-32B)	lab_her2_score	Score	0.600000	False
+Gemma-4-12B-it	gemma-4-12B-it	Open, larger (12-32B)	rank4_tps_ignite	Score	0.440000	False
+Gemma-4-12B-it	gemma-4-12B-it	Open, larger (12-32B)	rank4_deepliif	Score	0.349206	False
+Gemma-4-12B-it	gemma-4-12B-it	Open, larger (12-32B)	rank6_er_lab	Score	0.278689	False
+Gemma-4-12B-it	gemma-4-12B-it	Open, larger (12-32B)	rank6_pr_lab	Score	0.040000	False
+Gemma-4-12B-it	gemma-4-12B-it	Open, larger (12-32B)	rank6_ki67_lab	Score	0.173077	False
+Gemma-4-12B-it	gemma-4-12B-it	Open, larger (12-32B)	kb_consistency_pairs	Know	0.640000	False
+Gemma-4-12B-it	gemma-4-12B-it	Open, larger (12-32B)	kb_none_or_tie	Know	0.570000	False
+Gemma-4-12B-it	gemma-4-12B-it	Open, larger (12-32B)	kb_pitfall	Know	0.440000	False
+Gemma-4-12B-it	gemma-4-12B-it	Open, larger (12-32B)	kb_panel_choice	Know	0.329114	False
+Gemma-4-12B-it	gemma-4-12B-it	Open, larger (12-32B)	kb_scoring_rules	Know	0.520000	False
+Gemma-4-12B-it	gemma-4-12B-it	Open, larger (12-32B)	kb_panel_reading	Know	0.550000	False
+Gemma-4-12B-it	gemma-4-12B-it	Open, larger (12-32B)	kb_two_step_chain	Know	0.406593	False
+Gemma-4-12B-it	gemma-4-12B-it	Open, larger (12-32B)	kb_immunoprofile	Know	0.440000	False
+Gemma-4-12B-it	gemma-4-12B-it	Open, larger (12-32B)	kb_marker_six_tumours	Know	0.370000	False
+Gemma-4-12B-it	gemma-4-12B-it	Open, larger (12-32B)	kb_scoring_cases	Know	0.526316	False
+InternVL3.5-14B	InternVL3_5-14B	Open, larger (12-32B)	hpa_pair	Read	0.133333	False
+InternVL3.5-14B	InternVL3_5-14B	Open, larger (12-32B)	restained_location_celltype	Read	0.233333	False
+InternVL3.5-14B	InternVL3_5-14B	Open, larger (12-32B)	cellset_deepliif	Read	0.440000	False
+InternVL3.5-14B	InternVL3_5-14B	Open, larger (12-32B)	cellset_lynsec	Read	0.166667	False
+InternVL3.5-14B	InternVL3_5-14B	Open, larger (12-32B)	cellset_restained	Read	0.280000	False
+InternVL3.5-14B	InternVL3_5-14B	Open, larger (12-32B)	tumourcell_ignite	Read	0.160000	False
+InternVL3.5-14B	InternVL3_5-14B	Open, larger (12-32B)	pdl1_tps_ignite	Score	0.395617	False
+InternVL3.5-14B	InternVL3_5-14B	Open, larger (12-32B)	declining_ignite	Score	0.500000	False
+InternVL3.5-14B	InternVL3_5-14B	Open, larger (12-32B)	assess_pdl1_ignite	Score	0.513158	False
+InternVL3.5-14B	InternVL3_5-14B	Open, larger (12-32B)	count_ignite	Score	0.006667	False
+InternVL3.5-14B	InternVL3_5-14B	Open, larger (12-32B)	lab_er_percent	Score	5.856400	True
+InternVL3.5-14B	InternVL3_5-14B	Open, larger (12-32B)	lab_pr_percent	Score	6.169400	True
+InternVL3.5-14B	InternVL3_5-14B	Open, larger (12-32B)	lab_ki67_index	Score	7.794400	True
+InternVL3.5-14B	InternVL3_5-14B	Open, larger (12-32B)	lab_er_hscore	Score	92.361800	True
+InternVL3.5-14B	InternVL3_5-14B	Open, larger (12-32B)	lab_pr_hscore	Score	86.672600	True
+InternVL3.5-14B	InternVL3_5-14B	Open, larger (12-32B)	lab_her2_score	Score	0.540000	False
+InternVL3.5-14B	InternVL3_5-14B	Open, larger (12-32B)	rank4_tps_ignite	Score	0.280000	False
+InternVL3.5-14B	InternVL3_5-14B	Open, larger (12-32B)	rank4_deepliif	Score	0.238095	False
+InternVL3.5-14B	InternVL3_5-14B	Open, larger (12-32B)	rank6_er_lab	Score	0.196721	False
+InternVL3.5-14B	InternVL3_5-14B	Open, larger (12-32B)	rank6_pr_lab	Score	0.040000	False
+InternVL3.5-14B	InternVL3_5-14B	Open, larger (12-32B)	rank6_ki67_lab	Score	0.134615	False
+InternVL3.5-14B	InternVL3_5-14B	Open, larger (12-32B)	kb_consistency_pairs	Know	0.320000	False
+InternVL3.5-14B	InternVL3_5-14B	Open, larger (12-32B)	kb_none_or_tie	Know	0.390000	False
+InternVL3.5-14B	InternVL3_5-14B	Open, larger (12-32B)	kb_pitfall	Know	0.460000	False
+InternVL3.5-14B	InternVL3_5-14B	Open, larger (12-32B)	kb_panel_choice	Know	0.164557	False
+InternVL3.5-14B	InternVL3_5-14B	Open, larger (12-32B)	kb_scoring_rules	Know	0.340000	False
+InternVL3.5-14B	InternVL3_5-14B	Open, larger (12-32B)	kb_panel_reading	Know	0.360000	False
+InternVL3.5-14B	InternVL3_5-14B	Open, larger (12-32B)	kb_two_step_chain	Know	0.153846	False
+InternVL3.5-14B	InternVL3_5-14B	Open, larger (12-32B)	kb_immunoprofile	Know	0.180000	False
+InternVL3.5-14B	InternVL3_5-14B	Open, larger (12-32B)	kb_marker_six_tumours	Know	0.180000	False
+InternVL3.5-14B	InternVL3_5-14B	Open, larger (12-32B)	kb_scoring_cases	Know	0.421053	False
+Qwen2.5-VL-32B-Instruct (AWQ)	Qwen2.5-VL-32B-Instruct-AWQ	Open, larger (12-32B)	hpa_pair	Read	0.040000	False
+Qwen2.5-VL-32B-Instruct (AWQ)	Qwen2.5-VL-32B-Instruct-AWQ	Open, larger (12-32B)	restained_location_celltype	Read	0.250000	False
+Qwen2.5-VL-32B-Instruct (AWQ)	Qwen2.5-VL-32B-Instruct-AWQ	Open, larger (12-32B)	cellset_deepliif	Read	0.333333	False
+Qwen2.5-VL-32B-Instruct (AWQ)	Qwen2.5-VL-32B-Instruct-AWQ	Open, larger (12-32B)	cellset_lynsec	Read	0.080000	False
+Qwen2.5-VL-32B-Instruct (AWQ)	Qwen2.5-VL-32B-Instruct-AWQ	Open, larger (12-32B)	cellset_restained	Read	0.133333	False
+Qwen2.5-VL-32B-Instruct (AWQ)	Qwen2.5-VL-32B-Instruct-AWQ	Open, larger (12-32B)	tumourcell_ignite	Read	0.066667	False
+Qwen2.5-VL-32B-Instruct (AWQ)	Qwen2.5-VL-32B-Instruct-AWQ	Open, larger (12-32B)	pdl1_tps_ignite	Score	0.063272	False
+Qwen2.5-VL-32B-Instruct (AWQ)	Qwen2.5-VL-32B-Instruct-AWQ	Open, larger (12-32B)	declining_ignite	Score	0.490000	False
+Qwen2.5-VL-32B-Instruct (AWQ)	Qwen2.5-VL-32B-Instruct-AWQ	Open, larger (12-32B)	assess_pdl1_ignite	Score	0.210526	False
+Qwen2.5-VL-32B-Instruct (AWQ)	Qwen2.5-VL-32B-Instruct-AWQ	Open, larger (12-32B)	count_ignite	Score	0.000000	False
+Qwen2.5-VL-32B-Instruct (AWQ)	Qwen2.5-VL-32B-Instruct-AWQ	Open, larger (12-32B)	lab_er_percent	Score	26.207200	True
+Qwen2.5-VL-32B-Instruct (AWQ)	Qwen2.5-VL-32B-Instruct-AWQ	Open, larger (12-32B)	lab_pr_percent	Score	17.857800	True
+Qwen2.5-VL-32B-Instruct (AWQ)	Qwen2.5-VL-32B-Instruct-AWQ	Open, larger (12-32B)	lab_ki67_index	Score	14.965200	True
+Qwen2.5-VL-32B-Instruct (AWQ)	Qwen2.5-VL-32B-Instruct-AWQ	Open, larger (12-32B)	lab_er_hscore	Score	73.208200	True
+Qwen2.5-VL-32B-Instruct (AWQ)	Qwen2.5-VL-32B-Instruct-AWQ	Open, larger (12-32B)	lab_pr_hscore	Score	55.530600	True
+Qwen2.5-VL-32B-Instruct (AWQ)	Qwen2.5-VL-32B-Instruct-AWQ	Open, larger (12-32B)	lab_her2_score	Score	0.520000	False
+Qwen2.5-VL-32B-Instruct (AWQ)	Qwen2.5-VL-32B-Instruct-AWQ	Open, larger (12-32B)	rank4_tps_ignite	Score	0.400000	False
+Qwen2.5-VL-32B-Instruct (AWQ)	Qwen2.5-VL-32B-Instruct-AWQ	Open, larger (12-32B)	rank4_deepliif	Score	0.174603	False
+Qwen2.5-VL-32B-Instruct (AWQ)	Qwen2.5-VL-32B-Instruct-AWQ	Open, larger (12-32B)	rank6_er_lab	Score	0.049180	False
+Qwen2.5-VL-32B-Instruct (AWQ)	Qwen2.5-VL-32B-Instruct-AWQ	Open, larger (12-32B)	rank6_pr_lab	Score	0.000000	False
+Qwen2.5-VL-32B-Instruct (AWQ)	Qwen2.5-VL-32B-Instruct-AWQ	Open, larger (12-32B)	rank6_ki67_lab	Score	0.019231	False
+Qwen2.5-VL-32B-Instruct (AWQ)	Qwen2.5-VL-32B-Instruct-AWQ	Open, larger (12-32B)	kb_consistency_pairs	Know	0.400000	False
+Qwen2.5-VL-32B-Instruct (AWQ)	Qwen2.5-VL-32B-Instruct-AWQ	Open, larger (12-32B)	kb_none_or_tie	Know	0.470000	False
+Qwen2.5-VL-32B-Instruct (AWQ)	Qwen2.5-VL-32B-Instruct-AWQ	Open, larger (12-32B)	kb_pitfall	Know	0.450000	False
+Qwen2.5-VL-32B-Instruct (AWQ)	Qwen2.5-VL-32B-Instruct-AWQ	Open, larger (12-32B)	kb_panel_choice	Know	0.278481	False
+Qwen2.5-VL-32B-Instruct (AWQ)	Qwen2.5-VL-32B-Instruct-AWQ	Open, larger (12-32B)	kb_scoring_rules	Know	0.380000	False
+Qwen2.5-VL-32B-Instruct (AWQ)	Qwen2.5-VL-32B-Instruct-AWQ	Open, larger (12-32B)	kb_panel_reading	Know	0.310000	False
+Qwen2.5-VL-32B-Instruct (AWQ)	Qwen2.5-VL-32B-Instruct-AWQ	Open, larger (12-32B)	kb_two_step_chain	Know	0.197802	False
+Qwen2.5-VL-32B-Instruct (AWQ)	Qwen2.5-VL-32B-Instruct-AWQ	Open, larger (12-32B)	kb_immunoprofile	Know	0.210000	False
+Qwen2.5-VL-32B-Instruct (AWQ)	Qwen2.5-VL-32B-Instruct-AWQ	Open, larger (12-32B)	kb_marker_six_tumours	Know	0.270000	False
+Qwen2.5-VL-32B-Instruct (AWQ)	Qwen2.5-VL-32B-Instruct-AWQ	Open, larger (12-32B)	kb_scoring_cases	Know	0.494737	False
+Qwen3-VL-30B-A3B-Thinking	Qwen3-VL-30B-A3B-Thinking	Open, larger (12-32B)	hpa_pair	Read	0.333333	False
+Qwen3-VL-30B-A3B-Thinking	Qwen3-VL-30B-A3B-Thinking	Open, larger (12-32B)	restained_location_celltype	Read	0.250000	False
+Qwen3-VL-30B-A3B-Thinking	Qwen3-VL-30B-A3B-Thinking	Open, larger (12-32B)	cellset_deepliif	Read	0.473333	False
+Qwen3-VL-30B-A3B-Thinking	Qwen3-VL-30B-A3B-Thinking	Open, larger (12-32B)	cellset_lynsec	Read	0.246667	False
+Qwen3-VL-30B-A3B-Thinking	Qwen3-VL-30B-A3B-Thinking	Open, larger (12-32B)	cellset_restained	Read	0.240000	False
+Qwen3-VL-30B-A3B-Thinking	Qwen3-VL-30B-A3B-Thinking	Open, larger (12-32B)	tumourcell_ignite	Read	0.106667	False
+Qwen3-VL-30B-A3B-Thinking	Qwen3-VL-30B-A3B-Thinking	Open, larger (12-32B)	pdl1_tps_ignite	Score	0.223397	False
+Qwen3-VL-30B-A3B-Thinking	Qwen3-VL-30B-A3B-Thinking	Open, larger (12-32B)	declining_ignite	Score	0.545000	False
+Qwen3-VL-30B-A3B-Thinking	Qwen3-VL-30B-A3B-Thinking	Open, larger (12-32B)	assess_pdl1_ignite	Score	0.276316	False
+Qwen3-VL-30B-A3B-Thinking	Qwen3-VL-30B-A3B-Thinking	Open, larger (12-32B)	count_ignite	Score	0.000000	False
+Qwen3-VL-30B-A3B-Thinking	Qwen3-VL-30B-A3B-Thinking	Open, larger (12-32B)	lab_er_percent	Score	10.812000	True
+Qwen3-VL-30B-A3B-Thinking	Qwen3-VL-30B-A3B-Thinking	Open, larger (12-32B)	lab_pr_percent	Score	9.601800	True
+Qwen3-VL-30B-A3B-Thinking	Qwen3-VL-30B-A3B-Thinking	Open, larger (12-32B)	lab_ki67_index	Score	13.620800	True
+Qwen3-VL-30B-A3B-Thinking	Qwen3-VL-30B-A3B-Thinking	Open, larger (12-32B)	lab_er_hscore	Score	34.549000	True
+Qwen3-VL-30B-A3B-Thinking	Qwen3-VL-30B-A3B-Thinking	Open, larger (12-32B)	lab_pr_hscore	Score	35.493400	True
+Qwen3-VL-30B-A3B-Thinking	Qwen3-VL-30B-A3B-Thinking	Open, larger (12-32B)	lab_her2_score	Score	0.540000	False
+Qwen3-VL-30B-A3B-Thinking	Qwen3-VL-30B-A3B-Thinking	Open, larger (12-32B)	rank4_tps_ignite	Score	0.440000	False
+Qwen3-VL-30B-A3B-Thinking	Qwen3-VL-30B-A3B-Thinking	Open, larger (12-32B)	rank4_deepliif	Score	0.253968	False
+Qwen3-VL-30B-A3B-Thinking	Qwen3-VL-30B-A3B-Thinking	Open, larger (12-32B)	rank6_er_lab	Score	0.147541	False
+Qwen3-VL-30B-A3B-Thinking	Qwen3-VL-30B-A3B-Thinking	Open, larger (12-32B)	rank6_pr_lab	Score	0.040000	False
+Qwen3-VL-30B-A3B-Thinking	Qwen3-VL-30B-A3B-Thinking	Open, larger (12-32B)	rank6_ki67_lab	Score	0.057692	False
+Qwen3-VL-30B-A3B-Thinking	Qwen3-VL-30B-A3B-Thinking	Open, larger (12-32B)	kb_consistency_pairs	Know	0.460000	False
+Qwen3-VL-30B-A3B-Thinking	Qwen3-VL-30B-A3B-Thinking	Open, larger (12-32B)	kb_none_or_tie	Know	0.660000	False
+Qwen3-VL-30B-A3B-Thinking	Qwen3-VL-30B-A3B-Thinking	Open, larger (12-32B)	kb_pitfall	Know	0.500000	False
+Qwen3-VL-30B-A3B-Thinking	Qwen3-VL-30B-A3B-Thinking	Open, larger (12-32B)	kb_panel_choice	Know	0.443038	False
+Qwen3-VL-30B-A3B-Thinking	Qwen3-VL-30B-A3B-Thinking	Open, larger (12-32B)	kb_scoring_rules	Know	0.420000	False
+Qwen3-VL-30B-A3B-Thinking	Qwen3-VL-30B-A3B-Thinking	Open, larger (12-32B)	kb_panel_reading	Know	0.420000	False
+Qwen3-VL-30B-A3B-Thinking	Qwen3-VL-30B-A3B-Thinking	Open, larger (12-32B)	kb_two_step_chain	Know	0.318681	False
+Qwen3-VL-30B-A3B-Thinking	Qwen3-VL-30B-A3B-Thinking	Open, larger (12-32B)	kb_immunoprofile	Know	0.320000	False
+Qwen3-VL-30B-A3B-Thinking	Qwen3-VL-30B-A3B-Thinking	Open, larger (12-32B)	kb_marker_six_tumours	Know	0.390000	False
+Qwen3-VL-30B-A3B-Thinking	Qwen3-VL-30B-A3B-Thinking	Open, larger (12-32B)	kb_scoring_cases	Know	0.515789	False
+CLOVER-Qwen2.5-VL	CLOVER-Qwen2.5-VL	Pathology	hpa_pair	Read	0.186667	False
+CLOVER-Qwen2.5-VL	CLOVER-Qwen2.5-VL	Pathology	restained_location_celltype	Read	0.016667	False
+CLOVER-Qwen2.5-VL	CLOVER-Qwen2.5-VL	Pathology	cellset_deepliif	Read	0.080000	False
+CLOVER-Qwen2.5-VL	CLOVER-Qwen2.5-VL	Pathology	cellset_lynsec	Read	0.060000	False
+CLOVER-Qwen2.5-VL	CLOVER-Qwen2.5-VL	Pathology	cellset_restained	Read	0.086667	False
+CLOVER-Qwen2.5-VL	CLOVER-Qwen2.5-VL	Pathology	tumourcell_ignite	Read	0.106667	False
+CLOVER-Qwen2.5-VL	CLOVER-Qwen2.5-VL	Pathology	pdl1_tps_ignite	Score	0.219416	False
+CLOVER-Qwen2.5-VL	CLOVER-Qwen2.5-VL	Pathology	declining_ignite	Score	0.495000	False
+CLOVER-Qwen2.5-VL	CLOVER-Qwen2.5-VL	Pathology	assess_pdl1_ignite	Score	0.210526	False
+CLOVER-Qwen2.5-VL	CLOVER-Qwen2.5-VL	Pathology	count_ignite	Score	0.000000	False
+CLOVER-Qwen2.5-VL	CLOVER-Qwen2.5-VL	Pathology	lab_er_percent	Score	54.666800	True
+CLOVER-Qwen2.5-VL	CLOVER-Qwen2.5-VL	Pathology	lab_pr_percent	Score	44.486200	True
+CLOVER-Qwen2.5-VL	CLOVER-Qwen2.5-VL	Pathology	lab_ki67_index	Score	19.211200	True
+CLOVER-Qwen2.5-VL	CLOVER-Qwen2.5-VL	Pathology	lab_er_hscore	Score	105.197000	True
+CLOVER-Qwen2.5-VL	CLOVER-Qwen2.5-VL	Pathology	lab_pr_hscore	Score	104.280200	True
+CLOVER-Qwen2.5-VL	CLOVER-Qwen2.5-VL	Pathology	lab_her2_score	Score	0.500000	False
+CLOVER-Qwen2.5-VL	CLOVER-Qwen2.5-VL	Pathology	rank4_tps_ignite	Score	0.240000	False
+CLOVER-Qwen2.5-VL	CLOVER-Qwen2.5-VL	Pathology	rank4_deepliif	Score	0.142857	False
+CLOVER-Qwen2.5-VL	CLOVER-Qwen2.5-VL	Pathology	rank6_er_lab	Score	0.098361	False
+CLOVER-Qwen2.5-VL	CLOVER-Qwen2.5-VL	Pathology	rank6_pr_lab	Score	0.040000	False
+CLOVER-Qwen2.5-VL	CLOVER-Qwen2.5-VL	Pathology	rank6_ki67_lab	Score	0.019231	False
+CLOVER-Qwen2.5-VL	CLOVER-Qwen2.5-VL	Pathology	kb_consistency_pairs	Know	0.180000	False
+CLOVER-Qwen2.5-VL	CLOVER-Qwen2.5-VL	Pathology	kb_none_or_tie	Know	0.370000	False
+CLOVER-Qwen2.5-VL	CLOVER-Qwen2.5-VL	Pathology	kb_pitfall	Know	0.270000	False
+CLOVER-Qwen2.5-VL	CLOVER-Qwen2.5-VL	Pathology	kb_panel_choice	Know	0.037975	False
+CLOVER-Qwen2.5-VL	CLOVER-Qwen2.5-VL	Pathology	kb_scoring_rules	Know	0.280000	False
+CLOVER-Qwen2.5-VL	CLOVER-Qwen2.5-VL	Pathology	kb_panel_reading	Know	0.180000	False
+CLOVER-Qwen2.5-VL	CLOVER-Qwen2.5-VL	Pathology	kb_two_step_chain	Know	0.032967	False
+CLOVER-Qwen2.5-VL	CLOVER-Qwen2.5-VL	Pathology	kb_immunoprofile	Know	0.100000	False
+CLOVER-Qwen2.5-VL	CLOVER-Qwen2.5-VL	Pathology	kb_marker_six_tumours	Know	0.090000	False
+CLOVER-Qwen2.5-VL	CLOVER-Qwen2.5-VL	Pathology	kb_scoring_cases	Know	0.315789	False
+PathGen-LLaVA	PathGen-LLaVA	Pathology	hpa_pair	Read	0.026667	False
+PathGen-LLaVA	PathGen-LLaVA	Pathology	restained_location_celltype	Read	0.158333	False
+PathGen-LLaVA	PathGen-LLaVA	Pathology	cellset_deepliif	Read	0.086667	False
+PathGen-LLaVA	PathGen-LLaVA	Pathology	cellset_lynsec	Read	0.046667	False
+PathGen-LLaVA	PathGen-LLaVA	Pathology	cellset_restained	Read	0.040000	False
+PathGen-LLaVA	PathGen-LLaVA	Pathology	tumourcell_ignite	Read	0.046667	False
+PathGen-LLaVA	PathGen-LLaVA	Pathology	pdl1_tps_ignite	Score	0.525701	False
+PathGen-LLaVA	PathGen-LLaVA	Pathology	declining_ignite	Score	0.480000	False
+PathGen-LLaVA	PathGen-LLaVA	Pathology	assess_pdl1_ignite	Score	0.026316	False
+PathGen-LLaVA	PathGen-LLaVA	Pathology	count_ignite	Score	0.000000	False
+PathGen-LLaVA	PathGen-LLaVA	Pathology	lab_er_percent	Score	49.197600	True
+PathGen-LLaVA	PathGen-LLaVA	Pathology	lab_pr_percent	Score	53.381400	True
+PathGen-LLaVA	PathGen-LLaVA	Pathology	lab_ki67_index	Score	18.146400	True
+PathGen-LLaVA	PathGen-LLaVA	Pathology	lab_er_hscore	Score	56.882700	True
+PathGen-LLaVA	PathGen-LLaVA	Pathology	lab_pr_hscore	Score	68.578200	True
+PathGen-LLaVA	PathGen-LLaVA	Pathology	lab_her2_score	Score	0.360000	False
+PathGen-LLaVA	PathGen-LLaVA	Pathology	rank4_tps_ignite	Score	0.000000	False
+PathGen-LLaVA	PathGen-LLaVA	Pathology	rank4_deepliif	Score	0.031746	False
+PathGen-LLaVA	PathGen-LLaVA	Pathology	rank6_er_lab	Score	0.016393	False
+PathGen-LLaVA	PathGen-LLaVA	Pathology	rank6_pr_lab	Score	0.000000	False
+PathGen-LLaVA	PathGen-LLaVA	Pathology	rank6_ki67_lab	Score	0.000000	False
+PathGen-LLaVA	PathGen-LLaVA	Pathology	kb_consistency_pairs	Know	0.000000	False
+PathGen-LLaVA	PathGen-LLaVA	Pathology	kb_none_or_tie	Know	0.000000	False
+PathGen-LLaVA	PathGen-LLaVA	Pathology	kb_pitfall	Know	0.000000	False
+PathGen-LLaVA	PathGen-LLaVA	Pathology	kb_panel_choice	Know	0.012658	False
+PathGen-LLaVA	PathGen-LLaVA	Pathology	kb_scoring_rules	Know	0.000000	False
+PathGen-LLaVA	PathGen-LLaVA	Pathology	kb_panel_reading	Know	0.000000	False
+PathGen-LLaVA	PathGen-LLaVA	Pathology	kb_two_step_chain	Know	0.010989	False
+PathGen-LLaVA	PathGen-LLaVA	Pathology	kb_immunoprofile	Know	0.010000	False
+PathGen-LLaVA	PathGen-LLaVA	Pathology	kb_marker_six_tumours	Know	0.030000	False
+PathGen-LLaVA	PathGen-LLaVA	Pathology	kb_scoring_cases	Know	0.000000	False
+Patho-R1-3B	Patho-R1-3B	Pathology	hpa_pair	Read	0.013333	False
+Patho-R1-3B	Patho-R1-3B	Pathology	restained_location_celltype	Read	0.000000	False
+Patho-R1-3B	Patho-R1-3B	Pathology	cellset_deepliif	Read	0.066667	False
+Patho-R1-3B	Patho-R1-3B	Pathology	cellset_lynsec	Read	0.033333	False
+Patho-R1-3B	Patho-R1-3B	Pathology	cellset_restained	Read	0.033333	False
+Patho-R1-3B	Patho-R1-3B	Pathology	tumourcell_ignite	Read	0.000000	False
+Patho-R1-3B	Patho-R1-3B	Pathology	pdl1_tps_ignite	Score	0.032520	False
+Patho-R1-3B	Patho-R1-3B	Pathology	declining_ignite	Score	0.360000	False
+Patho-R1-3B	Patho-R1-3B	Pathology	assess_pdl1_ignite	Score	0.000000	False
+Patho-R1-3B	Patho-R1-3B	Pathology	count_ignite	Score	0.000000	False
+Patho-R1-3B	Patho-R1-3B	Pathology	lab_er_percent	Score	50.623300	True
+Patho-R1-3B	Patho-R1-3B	Pathology	lab_pr_percent	Score	17.500000	True
+Patho-R1-3B	Patho-R1-3B	Pathology	lab_ki67_index	Score	11.445000	True
+Patho-R1-3B	Patho-R1-3B	Pathology	lab_er_hscore	Score	200.000000	True
+Patho-R1-3B	Patho-R1-3B	Pathology	lab_pr_hscore	Score	186.513300	True
+Patho-R1-3B	Patho-R1-3B	Pathology	lab_her2_score	Score	0.120000	False
+Patho-R1-3B	Patho-R1-3B	Pathology	rank4_tps_ignite	Score	0.000000	False
+Patho-R1-3B	Patho-R1-3B	Pathology	rank4_deepliif	Score	0.000000	False
+Patho-R1-3B	Patho-R1-3B	Pathology	rank6_er_lab	Score	0.000000	False
+Patho-R1-3B	Patho-R1-3B	Pathology	rank6_pr_lab	Score	0.000000	False
+Patho-R1-3B	Patho-R1-3B	Pathology	rank6_ki67_lab	Score	0.000000	False
+Patho-R1-3B	Patho-R1-3B	Pathology	kb_consistency_pairs	Know	0.000000	False
+Patho-R1-3B	Patho-R1-3B	Pathology	kb_none_or_tie	Know	0.070000	False
+Patho-R1-3B	Patho-R1-3B	Pathology	kb_pitfall	Know	0.000000	False
+Patho-R1-3B	Patho-R1-3B	Pathology	kb_panel_choice	Know	0.000000	False
+Patho-R1-3B	Patho-R1-3B	Pathology	kb_scoring_rules	Know	0.000000	False
+Patho-R1-3B	Patho-R1-3B	Pathology	kb_panel_reading	Know	0.000000	False
+Patho-R1-3B	Patho-R1-3B	Pathology	kb_two_step_chain	Know	0.000000	False
+Patho-R1-3B	Patho-R1-3B	Pathology	kb_immunoprofile	Know	0.000000	False
+Patho-R1-3B	Patho-R1-3B	Pathology	kb_marker_six_tumours	Know	0.000000	False
+Patho-R1-3B	Patho-R1-3B	Pathology	kb_scoring_cases	Know	0.000000	False
+Patho-R1-7B	Patho-R1-7B	Pathology	hpa_pair	Read	0.026667	False
+Patho-R1-7B	Patho-R1-7B	Pathology	restained_location_celltype	Read	0.000000	False
+Patho-R1-7B	Patho-R1-7B	Pathology	cellset_deepliif	Read	0.180000	False
+Patho-R1-7B	Patho-R1-7B	Pathology	cellset_lynsec	Read	0.073333	False
+Patho-R1-7B	Patho-R1-7B	Pathology	cellset_restained	Read	0.060000	False
+Patho-R1-7B	Patho-R1-7B	Pathology	tumourcell_ignite	Read	0.073333	False
+Patho-R1-7B	Patho-R1-7B	Pathology	pdl1_tps_ignite	Score	0.154472	False
+Patho-R1-7B	Patho-R1-7B	Pathology	declining_ignite	Score	0.500000	False
+Patho-R1-7B	Patho-R1-7B	Pathology	assess_pdl1_ignite	Score	0.000000	False
+Patho-R1-7B	Patho-R1-7B	Pathology	count_ignite	Score	0.000000	False
+Patho-R1-7B	Patho-R1-7B	Pathology	lab_er_percent	Score	26.477600	True
+Patho-R1-7B	Patho-R1-7B	Pathology	lab_pr_percent	Score	26.843800	True
+Patho-R1-7B	Patho-R1-7B	Pathology	lab_ki67_index	Score	13.908000	True
+Patho-R1-7B	Patho-R1-7B	Pathology	lab_er_hscore	Score	147.448600	True
+Patho-R1-7B	Patho-R1-7B	Pathology	lab_pr_hscore	Score	147.655000	True
+Patho-R1-7B	Patho-R1-7B	Pathology	lab_her2_score	Score	0.500000	False
+Patho-R1-7B	Patho-R1-7B	Pathology	rank4_tps_ignite	Score	0.160000	False
+Patho-R1-7B	Patho-R1-7B	Pathology	rank4_deepliif	Score	0.190476	False
+Patho-R1-7B	Patho-R1-7B	Pathology	rank6_er_lab	Score	0.016393	False
+Patho-R1-7B	Patho-R1-7B	Pathology	rank6_pr_lab	Score	0.040000	False
+Patho-R1-7B	Patho-R1-7B	Pathology	rank6_ki67_lab	Score	0.000000	False
+Patho-R1-7B	Patho-R1-7B	Pathology	kb_consistency_pairs	Know	0.000000	False
+Patho-R1-7B	Patho-R1-7B	Pathology	kb_none_or_tie	Know	0.360000	False
+Patho-R1-7B	Patho-R1-7B	Pathology	kb_pitfall	Know	0.000000	False
+Patho-R1-7B	Patho-R1-7B	Pathology	kb_panel_choice	Know	0.037975	False
+Patho-R1-7B	Patho-R1-7B	Pathology	kb_scoring_rules	Know	0.100000	False
+Patho-R1-7B	Patho-R1-7B	Pathology	kb_panel_reading	Know	0.000000	False
+Patho-R1-7B	Patho-R1-7B	Pathology	kb_two_step_chain	Know	0.054945	False
+Patho-R1-7B	Patho-R1-7B	Pathology	kb_immunoprofile	Know	0.180000	False
+Patho-R1-7B	Patho-R1-7B	Pathology	kb_marker_six_tumours	Know	0.140000	False
+Patho-R1-7B	Patho-R1-7B	Pathology	kb_scoring_cases	Know	0.000000	False
+Quilt-LLaVA-v1.5-7B	Quilt-Llava-v1.5-7b	Pathology	hpa_pair	Read	0.000000	False
+Quilt-LLaVA-v1.5-7B	Quilt-Llava-v1.5-7b	Pathology	restained_location_celltype	Read	0.000000	False
+Quilt-LLaVA-v1.5-7B	Quilt-Llava-v1.5-7b	Pathology	cellset_deepliif	Read	0.086667	False
+Quilt-LLaVA-v1.5-7B	Quilt-Llava-v1.5-7b	Pathology	cellset_lynsec	Read	0.046667	False
+Quilt-LLaVA-v1.5-7B	Quilt-Llava-v1.5-7b	Pathology	cellset_restained	Read	0.046667	False
+Quilt-LLaVA-v1.5-7B	Quilt-Llava-v1.5-7b	Pathology	tumourcell_ignite	Read	0.000000	False
+Quilt-LLaVA-v1.5-7B	Quilt-Llava-v1.5-7b	Pathology	pdl1_tps_ignite	Score	0.024691	False
+Quilt-LLaVA-v1.5-7B	Quilt-Llava-v1.5-7b	Pathology	declining_ignite	Score	0.500000	False
+Quilt-LLaVA-v1.5-7B	Quilt-Llava-v1.5-7b	Pathology	assess_pdl1_ignite	Score	0.000000	False
+Quilt-LLaVA-v1.5-7B	Quilt-Llava-v1.5-7b	Pathology	count_ignite	Score	0.000000	False
+Quilt-LLaVA-v1.5-7B	Quilt-Llava-v1.5-7b	Pathology	lab_er_percent	Score	46.823600	True
+Quilt-LLaVA-v1.5-7B	Quilt-Llava-v1.5-7b	Pathology	lab_pr_percent	Score	42.953800	True
+Quilt-LLaVA-v1.5-7B	Quilt-Llava-v1.5-7b	Pathology	lab_ki67_index	Score	34.816800	True
+Quilt-LLaVA-v1.5-7B	Quilt-Llava-v1.5-7b	Pathology	lab_er_hscore	Score	65.622600	True
+Quilt-LLaVA-v1.5-7B	Quilt-Llava-v1.5-7b	Pathology	lab_pr_hscore	Score	63.544200	True
+Quilt-LLaVA-v1.5-7B	Quilt-Llava-v1.5-7b	Pathology	lab_her2_score	Score	0.240000	False
+Quilt-LLaVA-v1.5-7B	Quilt-Llava-v1.5-7b	Pathology	rank4_tps_ignite	Score	0.040000	False
+Quilt-LLaVA-v1.5-7B	Quilt-Llava-v1.5-7b	Pathology	rank4_deepliif	Score	0.031746	False
+Quilt-LLaVA-v1.5-7B	Quilt-Llava-v1.5-7b	Pathology	rank6_er_lab	Score	0.000000	False
+Quilt-LLaVA-v1.5-7B	Quilt-Llava-v1.5-7b	Pathology	rank6_pr_lab	Score	0.000000	False
+Quilt-LLaVA-v1.5-7B	Quilt-Llava-v1.5-7b	Pathology	rank6_ki67_lab	Score	0.000000	False
+Quilt-LLaVA-v1.5-7B	Quilt-Llava-v1.5-7b	Pathology	kb_consistency_pairs	Know	0.040000	False
+Quilt-LLaVA-v1.5-7B	Quilt-Llava-v1.5-7b	Pathology	kb_none_or_tie	Know	0.240000	False
+Quilt-LLaVA-v1.5-7B	Quilt-Llava-v1.5-7b	Pathology	kb_pitfall	Know	0.230000	False
+Quilt-LLaVA-v1.5-7B	Quilt-Llava-v1.5-7b	Pathology	kb_panel_choice	Know	0.025316	False
+Quilt-LLaVA-v1.5-7B	Quilt-Llava-v1.5-7b	Pathology	kb_scoring_rules	Know	0.180000	False
+Quilt-LLaVA-v1.5-7B	Quilt-Llava-v1.5-7b	Pathology	kb_panel_reading	Know	0.080000	False
+Quilt-LLaVA-v1.5-7B	Quilt-Llava-v1.5-7b	Pathology	kb_two_step_chain	Know	0.010989	False
+Quilt-LLaVA-v1.5-7B	Quilt-Llava-v1.5-7b	Pathology	kb_immunoprofile	Know	0.030000	False
+Quilt-LLaVA-v1.5-7B	Quilt-Llava-v1.5-7b	Pathology	kb_marker_six_tumours	Know	0.010000	False
+Quilt-LLaVA-v1.5-7B	Quilt-Llava-v1.5-7b	Pathology	kb_scoring_cases	Know	0.221053	False
+ScaleReasoner-R1	ScaleReasoner-R1	Pathology	hpa_pair	Read	0.026667	False
+ScaleReasoner-R1	ScaleReasoner-R1	Pathology	restained_location_celltype	Read	0.000000	False
+ScaleReasoner-R1	ScaleReasoner-R1	Pathology	cellset_deepliif	Read	0.200000	False
+ScaleReasoner-R1	ScaleReasoner-R1	Pathology	cellset_lynsec	Read	0.073333	False
+ScaleReasoner-R1	ScaleReasoner-R1	Pathology	cellset_restained	Read	0.053333	False
+ScaleReasoner-R1	ScaleReasoner-R1	Pathology	tumourcell_ignite	Read	0.080000	False
+ScaleReasoner-R1	ScaleReasoner-R1	Pathology	pdl1_tps_ignite	Score	0.154472	False
+ScaleReasoner-R1	ScaleReasoner-R1	Pathology	declining_ignite	Score	0.500000	False
+ScaleReasoner-R1	ScaleReasoner-R1	Pathology	assess_pdl1_ignite	Score	0.000000	False
+ScaleReasoner-R1	ScaleReasoner-R1	Pathology	count_ignite	Score	0.000000	False
+ScaleReasoner-R1	ScaleReasoner-R1	Pathology	lab_er_percent	Score	26.207600	True
+ScaleReasoner-R1	ScaleReasoner-R1	Pathology	lab_pr_percent	Score	23.777000	True
+ScaleReasoner-R1	ScaleReasoner-R1	Pathology	lab_ki67_index	Score	13.696800	True
+ScaleReasoner-R1	ScaleReasoner-R1	Pathology	lab_er_hscore	Score	148.448600	True
+ScaleReasoner-R1	ScaleReasoner-R1	Pathology	lab_pr_hscore	Score	147.755000	True
+ScaleReasoner-R1	ScaleReasoner-R1	Pathology	lab_her2_score	Score	0.500000	False
+ScaleReasoner-R1	ScaleReasoner-R1	Pathology	rank4_tps_ignite	Score	0.120000	False
+ScaleReasoner-R1	ScaleReasoner-R1	Pathology	rank4_deepliif	Score	0.206349	False
+ScaleReasoner-R1	ScaleReasoner-R1	Pathology	rank6_er_lab	Score	0.016393	False
+ScaleReasoner-R1	ScaleReasoner-R1	Pathology	rank6_pr_lab	Score	0.040000	False
+ScaleReasoner-R1	ScaleReasoner-R1	Pathology	rank6_ki67_lab	Score	0.019231	False
+ScaleReasoner-R1	ScaleReasoner-R1	Pathology	kb_consistency_pairs	Know	0.000000	False
+ScaleReasoner-R1	ScaleReasoner-R1	Pathology	kb_none_or_tie	Know	0.340000	False
+ScaleReasoner-R1	ScaleReasoner-R1	Pathology	kb_pitfall	Know	0.000000	False
+ScaleReasoner-R1	ScaleReasoner-R1	Pathology	kb_panel_choice	Know	0.000000	False
+ScaleReasoner-R1	ScaleReasoner-R1	Pathology	kb_scoring_rules	Know	0.160000	False
+ScaleReasoner-R1	ScaleReasoner-R1	Pathology	kb_panel_reading	Know	0.040000	False
+ScaleReasoner-R1	ScaleReasoner-R1	Pathology	kb_two_step_chain	Know	0.054945	False
+ScaleReasoner-R1	ScaleReasoner-R1	Pathology	kb_immunoprofile	Know	0.170000	False
+ScaleReasoner-R1	ScaleReasoner-R1	Pathology	kb_marker_six_tumours	Know	0.100000	False
+ScaleReasoner-R1	ScaleReasoner-R1	Pathology	kb_scoring_cases	Know	0.000000	False
