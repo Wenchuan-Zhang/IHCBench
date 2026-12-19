@@ -4,11 +4,12 @@
 </h1></div>
 
 <p align="center">
-  📃 Paper (arXiv, coming soon) • 🏆 <a href="#-leaderboard">Leaderboard</a> • 🤗 <a href="https://huggingface.co/datasets/WenchuanZhang/IHCBench" target="_blank">Dataset</a> • 🛠️ <a href="#%EF%B8%8F-quick-start">Quick Start</a><br>
+  📃 <a href="https://arxiv.org/abs/2612.23946" target="_blank">Paper</a> • 🏆 <a href="#-leaderboard">Leaderboard</a> • 🤗 <a href="https://huggingface.co/datasets/WenchuanZhang/IHCBench" target="_blank">Dataset</a> • 🛠️ <a href="#%EF%B8%8F-quick-start">Quick Start</a><br>
 </p>
 
 ## 🔔 News
 
+- [2026-12-15] The paper is on arXiv: [arXiv:2612.23946](https://arxiv.org/abs/2612.23946).
 - [2026-12] The IHCBench suite (**dataset, evaluation code and image-rebuild scripts**) is prepared for release. The repository and the dataset are private during preparation.
 
 ## 📖 Introduction
@@ -240,7 +241,7 @@ If you find IHCBench useful, please cite our paper:
 @article{zhang2026ihcbench,
   title   = {{IHCBench}: A Benchmark of Immunohistochemistry Reading, Scoring and Panel Reasoning for Generative Vision--Language Models},
   author  = {Zhang, Wenchuan and Zhang, Chengyang and Wu, Xiaoyan and Yin, Ting and Shu, Chen and Chen, Jie and Zhang, Shuwan and Zhang, Zhang and Li, Fengling and Yi, Yuhao and Lv, Jiancheng and Bu, Hong},
-  journal = {arXiv preprint},
+  journal = {arXiv preprint arXiv:2612.23946},
   year    = {2026}
 }
 ```
