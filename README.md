@@ -10,7 +10,6 @@
 ## 🔔 News
 
 - [2026-12-15] The paper is on arXiv: [arXiv:2612.23946](https://arxiv.org/abs/2612.23946).
-- [2026-12] The IHCBench suite (**dataset, evaluation code and image-rebuild scripts**) is prepared for release. The repository and the dataset are private during preparation.
 
 ## 📖 Introduction
 
@@ -173,8 +172,7 @@ This installs the `ihcbench` command (Python ≥ 3.9; depends on Pillow, NumPy, 
 ### Download the dataset
 
 ```bash
-huggingface-cli login            # the dataset is private during preparation
-ihcbench download --out data/IHCBench                     # everything (about 14 GB, mostly HPA images)
+ihcbench download --out data/IHCBench                     # everything (about 16 GB, mostly HPA images)
 ihcbench download --out data/IHCBench --groups kb_pitfall,cellset_lynsec   # or only some groups
 ```
 
